@@ -94,7 +94,7 @@ work:
     date_start: 2025-08-01
     date_end: 2026-05-31
     summary: |
-      Taught introductory physics lecture and laboratory courses across two semesters, with about 25–30 students per class. Sole instructor for the lecture course: wrote the lectures, exams, and quizzes and graded all assessments. Lead instructor for the laboratory sections.
+      Taught introductory physics lecture and laboratory courses across two semesters, about 100 students across four sections. Sole instructor for the lecture course: wrote the lectures, exams, and quizzes and graded all assessments. Lead instructor for the laboratory sections.
 
   - position: M.S. Thesis Researcher
     company_name: American Museum of Natural History

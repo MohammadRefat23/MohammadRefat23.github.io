@@ -19,7 +19,7 @@ card_image: /media/starry-starspots-mcmc-card.png
 card_image_alt: "Corner plot of posterior samples for starspot contrast and spot fraction, with the true values marked."
 ---
 
-This was a course project for Computational Methods in Physics at the CUNY Graduate Center (Fall 2023). It is separate from my M.S. thesis code.
+This was a course project for Computation Methods in Physics at the CUNY Graduate Center (Fall 2023). It is separate from my M.S. thesis code.
 
 I generated a synthetic rotational light curve from a single starspot with **starry**, then used the **emcee** ensemble sampler to infer the spot's contrast and spot fraction. The likelihood was based on \(\chi^2\) between the model and synthetic light curves, with uniform priors on both parameters. I ran 64 walkers, discarded burn-in samples, and compared the posterior with the true input values in a corner plot.
 

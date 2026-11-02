@@ -9,7 +9,7 @@ reading_time: false
 
 My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how metal–peptide frameworks respond to water.
 
-I am applying to physics PhD programs for Fall 2027.
+I plan to apply to physics PhD programs in fall 2027, for entry in Fall 2028.
 
 ## Current research
 
@@ -25,4 +25,4 @@ From 2018 to 2022 I was an AstroCom NYC Scholar, in an NSF-supported CUNY resear
 
 ## Teaching
 
-In 2025–26 I was an adjunct lecturer at Baruch College. I was sole instructor for the introductory physics lecture (PHYS 2002), writing the lectures, exams, and quizzes, and lead instructor for the introductory and Physics II laboratories (PHYS 2003 and PHYS 3001), with about 25–30 students per class.
+In 2025–26 I was an adjunct lecturer at Baruch College, teaching about 100 students across four sections. I was sole instructor for two sections of the introductory physics lecture (PHYS 2002, one online and one in person), writing the lectures, exams, and quizzes, and lead instructor for the introductory and Physics II laboratories (PHYS 2003 and PHYS 3001).

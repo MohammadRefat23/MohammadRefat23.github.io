@@ -16,7 +16,7 @@ sections:
       text: |-
         My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how metal–peptide frameworks respond to water. My research so far has been in astrophysics, where I used light-curve inversion, spectroscopy, and statistical modeling to recover stellar surfaces, brown-dwarf atmospheres, and the chemistry of a stellar stream.
 
-        **Applying to physics PhD programs for Fall 2027.**
+        **Planning to apply to physics PhD programs in fall 2027, for Fall 2028 entry.**
 
         {{< button text="View Research" url="/research/" />}}
         {{< button text="View Projects" url="/projects/" />}}
