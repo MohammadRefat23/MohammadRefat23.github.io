@@ -59,6 +59,13 @@
       "regulation": "M-C",
       "path": "snapshots/Doubles-Bo3/M-C/2026-09.json",
       "total_battles": 223477
+    },
+    {
+      "month": "2026-10",
+      "format": "Doubles Bo3",
+      "regulation": "M-C",
+      "path": "snapshots/Doubles-Bo3/M-C/2026-10.json",
+      "total_battles": 262609
     }
   ],
   "comparisons": [
@@ -498,6 +505,97 @@
           "usage_change_pp": -2.66572,
           "earlier_rank": 22,
           "later_rank": 32
+        }
+      ]
+    },
+    {
+      "regulation": "M-C",
+      "earlier_month": "2026-09",
+      "later_month": "2026-10",
+      "earlier_battles": 223477,
+      "later_battles": 262609,
+      "shared_roster": 341,
+      "earlier_only": [],
+      "later_only": [],
+      "top_n": 15,
+      "top_n_overlap": 11,
+      "top_n_overlap_pct": 73.33,
+      "top_n_entered": [
+        "Garchomp",
+        "Garchomp-Mega-Z",
+        "Pelipper",
+        "Volcarona"
+      ],
+      "top_n_exited": [
+        "Arcanine-Hisui",
+        "Indeedee-F",
+        "Salamence-Mega",
+        "Sylveon"
+      ],
+      "spearman_rho_shared": 0.934628316521855,
+      "sum_squared_rank_differences": 432014,
+      "largest_usage_gains": [
+        {
+          "pokemon": "Garchomp",
+          "usage_change_pp": 10.24389,
+          "earlier_rank": 18,
+          "later_rank": 8
+        },
+        {
+          "pokemon": "Charizard-Mega-Y",
+          "usage_change_pp": 6.97921,
+          "earlier_rank": 11,
+          "later_rank": 5
+        },
+        {
+          "pokemon": "Basculegion-F",
+          "usage_change_pp": 6.22308,
+          "earlier_rank": 133,
+          "later_rank": 31
+        },
+        {
+          "pokemon": "Raichu-Mega-X",
+          "usage_change_pp": 5.60949,
+          "earlier_rank": 76,
+          "later_rank": 32
+        },
+        {
+          "pokemon": "Venusaur",
+          "usage_change_pp": 5.58855,
+          "earlier_rank": 35,
+          "later_rank": 19
+        }
+      ],
+      "largest_usage_declines": [
+        {
+          "pokemon": "Salamence-Mega",
+          "usage_change_pp": -16.5045,
+          "earlier_rank": 6,
+          "later_rank": 25
+        },
+        {
+          "pokemon": "Rillaboom",
+          "usage_change_pp": -14.62008,
+          "earlier_rank": 1,
+          "later_rank": 2
+        },
+        {
+          "pokemon": "Gholdengo",
+          "usage_change_pp": -12.04619,
+          "earlier_rank": 5,
+          "later_rank": 13
+        },
+        {
+          "pokemon": "Arcanine-Hisui",
+          "usage_change_pp": -7.58468,
+          "earlier_rank": 10,
+          "later_rank": 26
+        },
+        {
+          "pokemon": "Indeedee-F",
+          "usage_change_pp": -4.92144,
+          "earlier_rank": 12,
+          "later_rank": 20
         }
       ]
     }

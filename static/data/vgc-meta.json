@@ -1,167 +1,167 @@
 {
   "schema_version": 2,
   "source": "Smogon / Pokémon Showdown",
-  "source_url": "https://www.smogon.com/stats/2026-09/gen9championsvgc2026regmcbo3-1630.txt",
+  "source_url": "https://www.smogon.com/stats/2026-10/gen9championsvgc2026regmcbo3-1630.txt",
   "attribution": "Usage statistics: Smogon / Pokémon Showdown",
   "format": "Doubles Bo3",
   "regulation": "M-C",
   "rating_cutoff": 1630,
-  "month": "2026-09",
-  "updated": "2026-10-11",
-  "total_battles": 223477,
-  "avg_weight_per_team": 0.164,
+  "month": "2026-10",
+  "updated": "2026-11-03",
+  "total_battles": 262609,
+  "avg_weight_per_team": 0.213,
   "top_n": 15,
   "roster_size": 341,
   "pokemon": [
     {
+      "id": "incineroar",
+      "name": "Incineroar",
+      "rank": 1,
+      "usage_pct": 42.20656,
+      "raw": 199344,
+      "raw_pct": 39.303,
+      "real": 124097,
+      "real_pct": 51.383
+    },
+    {
       "id": "rillaboom",
       "name": "Rillaboom",
-      "rank": 1,
-      "usage_pct": 55.77016,
-      "raw": 229704,
-      "raw_pct": 51.393,
-      "real": 120007,
-      "real_pct": 57.135
+      "rank": 2,
+      "usage_pct": 41.15008,
+      "raw": 211107,
+      "raw_pct": 41.622,
+      "real": 106861,
+      "real_pct": 44.246
     },
     {
       "id": "sneasler",
       "name": "Sneasler",
-      "rank": 2,
-      "usage_pct": 42.59141,
-      "raw": 183351,
-      "raw_pct": 41.022,
-      "real": 91303,
-      "real_pct": 43.469
-    },
-    {
-      "id": "incineroar",
-      "name": "Incineroar",
       "rank": 3,
-      "usage_pct": 40.46898,
-      "raw": 157805,
-      "raw_pct": 35.307,
-      "real": 98859,
-      "real_pct": 47.067
+      "usage_pct": 39.69051,
+      "raw": 181451,
+      "raw_pct": 35.775,
+      "real": 89875,
+      "real_pct": 37.213
     },
     {
       "id": "kingambit",
       "name": "Kingambit",
       "rank": 4,
-      "usage_pct": 30.58799,
-      "raw": 112688,
-      "raw_pct": 25.212,
-      "real": 55397,
-      "real_pct": 26.375
+      "usage_pct": 32.50885,
+      "raw": 132103,
+      "raw_pct": 26.046,
+      "real": 61709,
+      "real_pct": 25.551
     },
     {
-      "id": "gholdengo",
-      "name": "Gholdengo",
+      "id": "charizardmegay",
+      "name": "Charizard-Mega-Y",
       "rank": 5,
-      "usage_pct": 27.13932,
-      "raw": 103650,
-      "raw_pct": 23.19,
-      "real": 52925,
-      "real_pct": 25.198
+      "usage_pct": 22.9599,
+      "raw": 97266,
+      "raw_pct": 19.177,
+      "real": 45461,
+      "real_pct": 18.823
     },
     {
-      "id": "salamencemega",
-      "name": "Salamence-Mega",
+      "id": "basculegion",
+      "name": "Basculegion",
       "rank": 6,
-      "usage_pct": 25.21747,
-      "raw": 119757,
-      "raw_pct": 26.794,
-      "real": 44056,
-      "real_pct": 20.975
+      "usage_pct": 22.76318,
+      "raw": 86514,
+      "raw_pct": 17.057,
+      "real": 47823,
+      "real_pct": 19.801
     },
     {
       "id": "raichumegay",
       "name": "Raichu-Mega-Y",
       "rank": 7,
-      "usage_pct": 22.21117,
-      "raw": 79750,
-      "raw_pct": 17.843,
-      "real": 28615,
-      "real_pct": 13.624
+      "usage_pct": 20.37376,
+      "raw": 105806,
+      "raw_pct": 20.861,
+      "real": 36966,
+      "real_pct": 15.306
     },
     {
-      "id": "basculegion",
-      "name": "Basculegion",
+      "id": "garchomp",
+      "name": "Garchomp",
       "rank": 8,
-      "usage_pct": 17.29789,
-      "raw": 80875,
-      "raw_pct": 18.095,
-      "real": 42594,
-      "real_pct": 20.279
+      "usage_pct": 20.32475,
+      "raw": 85060,
+      "raw_pct": 16.771,
+      "real": 47149,
+      "real_pct": 19.522
     },
     {
       "id": "floettemega",
       "name": "Floette-Mega",
       "rank": 9,
-      "usage_pct": 16.58622,
-      "raw": 61176,
-      "raw_pct": 13.687,
-      "real": 17296,
-      "real_pct": 8.235
-    },
-    {
-      "id": "arcaninehisui",
-      "name": "Arcanine-Hisui",
-      "rank": 10,
-      "usage_pct": 16.17342,
-      "raw": 64643,
-      "raw_pct": 14.463,
-      "real": 36795,
-      "real_pct": 17.518
-    },
-    {
-      "id": "charizardmegay",
-      "name": "Charizard-Mega-Y",
-      "rank": 11,
-      "usage_pct": 15.98069,
-      "raw": 52983,
-      "raw_pct": 11.854,
-      "real": 21692,
-      "real_pct": 10.328
-    },
-    {
-      "id": "indeedeef",
-      "name": "Indeedee-F",
-      "rank": 12,
-      "usage_pct": 14.91261,
-      "raw": 83112,
-      "raw_pct": 18.595,
-      "real": 45685,
-      "real_pct": 21.751
-    },
-    {
-      "id": "farigiraf",
-      "name": "Farigiraf",
-      "rank": 13,
-      "usage_pct": 14.44391,
-      "raw": 69713,
-      "raw_pct": 15.597,
-      "real": 32555,
-      "real_pct": 15.499
+      "usage_pct": 18.76694,
+      "raw": 71769,
+      "raw_pct": 14.15,
+      "real": 21909,
+      "real_pct": 9.071
     },
     {
       "id": "archaludon",
       "name": "Archaludon",
-      "rank": 14,
-      "usage_pct": 13.35607,
-      "raw": 50573,
-      "raw_pct": 11.315,
-      "real": 27867,
-      "real_pct": 13.268
+      "rank": 10,
+      "usage_pct": 17.44758,
+      "raw": 83949,
+      "raw_pct": 16.552,
+      "real": 46653,
+      "real_pct": 19.317
     },
     {
-      "id": "sylveon",
-      "name": "Sylveon",
+      "id": "garchompmegaz",
+      "name": "Garchomp-Mega-Z",
+      "rank": 11,
+      "usage_pct": 16.53608,
+      "raw": 92200,
+      "raw_pct": 18.178,
+      "real": 37337,
+      "real_pct": 15.46
+    },
+    {
+      "id": "farigiraf",
+      "name": "Farigiraf",
+      "rank": 12,
+      "usage_pct": 15.33384,
+      "raw": 85766,
+      "raw_pct": 16.91,
+      "real": 41284,
+      "real_pct": 17.094
+    },
+    {
+      "id": "gholdengo",
+      "name": "Gholdengo",
+      "rank": 13,
+      "usage_pct": 15.09313,
+      "raw": 86740,
+      "raw_pct": 17.102,
+      "real": 41637,
+      "real_pct": 17.24
+    },
+    {
+      "id": "volcarona",
+      "name": "Volcarona",
+      "rank": 14,
+      "usage_pct": 14.19655,
+      "raw": 70992,
+      "raw_pct": 13.997,
+      "real": 33928,
+      "real_pct": 14.048
+    },
+    {
+      "id": "pelipper",
+      "name": "Pelipper",
       "rank": 15,
-      "usage_pct": 12.93476,
-      "raw": 50467,
-      "raw_pct": 11.291,
-      "real": 21548,
-      "real_pct": 10.259
+      "usage_pct": 14.14811,
+      "raw": 73987,
+      "raw_pct": 14.587,
+      "real": 45007,
+      "real_pct": 18.635
     }
   ]
 }
