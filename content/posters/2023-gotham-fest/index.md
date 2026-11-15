@@ -22,4 +22,6 @@ image:
 
 Poster presented at the **Center for Computational Astrophysics Gotham Fest** at the Simons Foundation in New York (2023).
 
+**My role:** First author and presenter. I fit light curves from 3D atmospheric simulations and Spitzer observations of two brown dwarfs with starry spherical-harmonic maps.
+
 {{< button text="View Research Project" url="/research/brown-dwarf-atmospheres/" />}}

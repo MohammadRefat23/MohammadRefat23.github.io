@@ -19,7 +19,7 @@ image:
 date: 2018-06-01
 ---
 
-**Project context:** AstroCom NYC Scholar · Flatiron Institute, Center for Computational Astrophysics · Advisor: Chang-Goo Kim · Jun – Aug 2018
+**Project context:** AstroCom NYC Scholar · Flatiron Institute, Center for Computational Astrophysics · Advisor: [Chang-Goo Kim](https://collaborate.princeton.edu/en/persons/changgoo-kim/) · Jun – Aug 2018
 
 ## Overview
 

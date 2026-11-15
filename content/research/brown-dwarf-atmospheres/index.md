@@ -19,7 +19,7 @@ image:
   preview_only: true
 ---
 
-**Project context:** BDNYC Researcher · American Museum of Natural History · Advisor: Johanna Vos · May 2021 – Aug 2023
+**Project context:** BDNYC Researcher · American Museum of Natural History · Advisor: [Johanna Vos](https://johannavos.github.io/) · May 2021 – Aug 2023
 
 ## Overview
 

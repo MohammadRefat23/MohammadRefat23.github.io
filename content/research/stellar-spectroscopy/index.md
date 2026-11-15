@@ -19,7 +19,7 @@ image:
   preview_only: true
 ---
 
-**Project context:** AstroCom NYC Scholar · American Museum of Natural History · Advisor: Allyson Sheffield · Aug 2018 – May 2020
+**Project context:** AstroCom NYC Scholar · American Museum of Natural History · Advisor: [Allyson Sheffield](https://commons.gc.cuny.edu/members/asheffield/) · Aug 2018 – May 2020
 
 ## Overview
 

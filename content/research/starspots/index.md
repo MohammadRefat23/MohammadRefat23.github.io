@@ -19,7 +19,7 @@ image:
   preview_only: true
 ---
 
-**Project context:** M.S. thesis research · American Museum of Natural History and the CUNY Graduate Center · Advisor: Lucy Lu · Aug 2023 – Sep 2025
+**Project context:** M.S. thesis research · American Museum of Natural History and the CUNY Graduate Center · Advisor: [Lucy Lu](https://astronomy.osu.edu/people/lu.3234) · Aug 2023 – Sep 2025
 
 ## Overview
 

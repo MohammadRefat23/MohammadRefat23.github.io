@@ -19,7 +19,7 @@ image:
   preview_only: true
 ---
 
-**Project context:** SDSS FAST Student Researcher · Sloan Digital Sky Survey Faculty and Student Team · Advisor: Allyson Sheffield · May 2020 – May 2021
+**Project context:** SDSS FAST Student Researcher · Sloan Digital Sky Survey Faculty and Student Team · Advisor: [Allyson Sheffield](https://commons.gc.cuny.edu/members/asheffield/) · May 2020 – May 2021
 
 ## Overview
 

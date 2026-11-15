@@ -15,7 +15,7 @@ tags:
   - "Stellar Clusters"
 ---
 
-**Project context:** Volunteer Researcher · American Museum of Natural History · Advisor: Dave Zurek · Sep 2026 – present
+**Project context:** Volunteer Researcher · American Museum of Natural History · Advisor: [Dave Zurek](https://www.amnh.org/research/staff-directory/david-zurek) · Sep 2026 – present
 
 ## Overview
 

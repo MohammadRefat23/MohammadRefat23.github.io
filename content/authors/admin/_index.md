@@ -19,10 +19,6 @@ role: Computational physics · forward and inverse modeling · Bayesian inferenc
 organizations:
   - name: M.S. in Astrophysics · The Graduate Center, CUNY
     url: https://www.gc.cuny.edu/
-  - name: Volunteer Researcher · American Museum of Natural History
-    url: https://www.amnh.org/
-  - name: Volunteer Researcher · University of North Carolina at Charlotte
-    url: https://qzhu2017.github.io/
 
 profiles:
   - icon: academicons/google-scholar

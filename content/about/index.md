@@ -7,7 +7,7 @@ show_date_updated: false
 reading_time: false
 ---
 
-My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how water-responsive materials, such as silk fibroin and metal–peptide frameworks, take up and respond to water.
+My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how water-responsive materials, such as silk fibroin and metal–peptide frameworks, take up and respond to water. In every project, I start by asking what a model can and cannot reliably recover from the data, and I test that before trusting a result.
 
 I plan to apply to physics PhD programs in fall 2027, for entry in Fall 2028.
 

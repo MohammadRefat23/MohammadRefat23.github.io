@@ -80,3 +80,5 @@ projects:
 
 slides: ""
 ---
+
+**My role:** Third of 18 authors. I performed the chemical-abundance analysis of the APOGEE-2 spectra in six Jhelum fields and contributed to identifying a new metal-poor red-giant member of the stream.
