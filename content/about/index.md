@@ -7,13 +7,13 @@ show_date_updated: false
 reading_time: false
 ---
 
-My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how metal–peptide frameworks respond to water.
+My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how water-responsive materials, such as silk fibroin and metal–peptide frameworks, take up and respond to water.
 
 I plan to apply to physics PhD programs in fall 2027, for entry in Fall 2028.
 
 ## Current research
 
-I am a volunteer researcher on two projects. At the American Museum of Natural History, I work on [Resolved Stellar Clusters](/research/resolved-stellar-clusters/) with Dave Zurek, auditing and correcting the statistical calculations in a code that assigns cluster-membership probabilities from Gaia astrometry. At the University of North Carolina at Charlotte, I work with Qiang Zhu's group on water-responsive metal–peptide frameworks, scoping a first simulation target.
+I am a volunteer researcher on three projects. At the CUNY Advanced Science Research Center, I work with Xi Chen's group and postdoctoral researcher W. MacSwain on water uptake in regenerated silk fibroin, setting up grand-canonical Monte Carlo and molecular dynamics simulations to distinguish bound from mobile water and link each to the material's water-responsive actuation. At the American Museum of Natural History, I work on [Resolved Stellar Clusters](/research/resolved-stellar-clusters/) with Dave Zurek, auditing and correcting the statistical calculations in a code that assigns cluster-membership probabilities from Gaia astrometry. At the University of North Carolina at Charlotte, I work with Qiang Zhu's group on water-responsive metal–peptide frameworks, scoping a first simulation target.
 
 ## Training
 

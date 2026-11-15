@@ -72,6 +72,14 @@ education:
 
 work:
   - position: Volunteer Researcher
+    company_name: CUNY Advanced Science Research Center
+    company_url: https://asrc.gc.cuny.edu/
+    icon: ''
+    date_start: 2026-11-01
+    summary: |
+      Water uptake and actuation in regenerated silk fibroin, advised by Xi Chen. Setting up grand-canonical Monte Carlo and molecular dynamics simulations with postdoctoral researcher W. MacSwain to distinguish bound from mobile water.
+
+  - position: Volunteer Researcher
     company_name: University of North Carolina at Charlotte
     company_url: https://qzhu2017.github.io/
     icon: ''
@@ -162,7 +170,7 @@ skills:
         icon: server
 ---
 
-My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how metal–peptide frameworks respond to water.
+My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how water-responsive materials, such as silk fibroin and metal–peptide frameworks, take up and respond to water.
 
 I earned an M.S. in Astrophysics from the [CUNY Graduate Center](https://www.gc.cuny.edu/physics). My thesis, [_Starspot Inference Using Light Curve Inversion Techniques_](https://academicworks.cuny.edu/gc_etds/6480/), examined what stellar surface information can be recovered reliably from rotational photometric light curves.
 

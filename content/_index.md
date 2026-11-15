@@ -14,7 +14,7 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
       text: |-
-        My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how metal–peptide frameworks respond to water. My research so far has been in astrophysics, where I used light-curve inversion, spectroscopy, and statistical modeling to recover stellar surfaces, brown-dwarf atmospheres, and the chemistry of a stellar stream.
+        My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how water-responsive materials, such as silk fibroin and metal–peptide frameworks, take up and respond to water. My research so far has been in astrophysics, where I used light-curve inversion, spectroscopy, and statistical modeling to recover stellar surfaces, brown-dwarf atmospheres, and the chemistry of a stellar stream.
 
         **Planning to apply to physics PhD programs in fall 2027, for Fall 2028 entry.**
 
