@@ -1,0 +1,3425 @@
+{
+  "schema_version": 2,
+  "month": "2026-11",
+  "format": "Doubles Bo3",
+  "regulation": "M-C",
+  "format_id": "gen9championsvgc2026regmcbo3",
+  "rating_cutoff": 1630,
+  "total_battles": 169838,
+  "avg_weight_per_team": 0.214,
+  "source": "Smogon / Pokémon Showdown",
+  "source_url": "https://www.smogon.com/stats/2026-11/gen9championsvgc2026regmcbo3-1630.txt",
+  "attribution": "Usage statistics: Smogon / Pokémon Showdown",
+  "pokemon": [
+    {
+      "id": "sneasler",
+      "name": "Sneasler",
+      "rank": 1,
+      "usage_pct": 48.20523,
+      "raw": 137778,
+      "raw_pct": 42.018,
+      "real": 69197,
+      "real_pct": 44.791
+    },
+    {
+      "id": "kingambit",
+      "name": "Kingambit",
+      "rank": 2,
+      "usage_pct": 44.01155,
+      "raw": 112668,
+      "raw_pct": 34.36,
+      "real": 53964,
+      "real_pct": 34.931
+    },
+    {
+      "id": "rillaboom",
+      "name": "Rillaboom",
+      "rank": 3,
+      "usage_pct": 36.9759,
+      "raw": 120281,
+      "raw_pct": 36.682,
+      "real": 64236,
+      "real_pct": 41.58
+    },
+    {
+      "id": "incineroar",
+      "name": "Incineroar",
+      "rank": 4,
+      "usage_pct": 35.80969,
+      "raw": 110249,
+      "raw_pct": 33.622,
+      "real": 66468,
+      "real_pct": 43.024
+    },
+    {
+      "id": "basculegion",
+      "name": "Basculegion",
+      "rank": 5,
+      "usage_pct": 33.27388,
+      "raw": 80287,
+      "raw_pct": 24.485,
+      "real": 45387,
+      "real_pct": 29.379
+    },
+    {
+      "id": "charizardmegay",
+      "name": "Charizard-Mega-Y",
+      "rank": 6,
+      "usage_pct": 27.76308,
+      "raw": 74990,
+      "raw_pct": 22.869,
+      "real": 33010,
+      "real_pct": 21.367
+    },
+    {
+      "id": "floettemega",
+      "name": "Floette-Mega",
+      "rank": 7,
+      "usage_pct": 22.55816,
+      "raw": 55017,
+      "raw_pct": 16.778,
+      "real": 16622,
+      "real_pct": 10.759
+    },
+    {
+      "id": "garchomp",
+      "name": "Garchomp",
+      "rank": 8,
+      "usage_pct": 22.11716,
+      "raw": 62392,
+      "raw_pct": 19.028,
+      "real": 34134,
+      "real_pct": 22.095
+    },
+    {
+      "id": "salamencemega",
+      "name": "Salamence-Mega",
+      "rank": 9,
+      "usage_pct": 20.15874,
+      "raw": 54506,
+      "raw_pct": 16.623,
+      "real": 18677,
+      "real_pct": 12.09
+    },
+    {
+      "id": "whimsicott",
+      "name": "Whimsicott",
+      "rank": 10,
+      "usage_pct": 19.57692,
+      "raw": 57660,
+      "raw_pct": 17.584,
+      "real": 25865,
+      "real_pct": 16.742
+    },
+    {
+      "id": "raichumegay",
+      "name": "Raichu-Mega-Y",
+      "rank": 11,
+      "usage_pct": 17.0499,
+      "raw": 56152,
+      "raw_pct": 17.125,
+      "real": 19938,
+      "real_pct": 12.906
+    },
+    {
+      "id": "farigiraf",
+      "name": "Farigiraf",
+      "rank": 12,
+      "usage_pct": 13.79378,
+      "raw": 47876,
+      "raw_pct": 14.601,
+      "real": 22644,
+      "real_pct": 14.657
+    },
+    {
+      "id": "staraptormega",
+      "name": "Staraptor-Mega",
+      "rank": 13,
+      "usage_pct": 11.40746,
+      "raw": 39968,
+      "raw_pct": 12.189,
+      "real": 14796,
+      "real_pct": 9.577
+    },
+    {
+      "id": "gholdengo",
+      "name": "Gholdengo",
+      "rank": 14,
+      "usage_pct": 11.19936,
+      "raw": 42959,
+      "raw_pct": 13.101,
+      "real": 19511,
+      "real_pct": 12.629
+    },
+    {
+      "id": "milotic",
+      "name": "Milotic",
+      "rank": 15,
+      "usage_pct": 11.09375,
+      "raw": 39127,
+      "raw_pct": 11.932,
+      "real": 15269,
+      "real_pct": 9.884
+    },
+    {
+      "id": "archaludon",
+      "name": "Archaludon",
+      "rank": 16,
+      "usage_pct": 11.08439,
+      "raw": 42033,
+      "raw_pct": 12.819,
+      "real": 23794,
+      "real_pct": 15.402
+    },
+    {
+      "id": "sylveon",
+      "name": "Sylveon",
+      "rank": 17,
+      "usage_pct": 10.7079,
+      "raw": 31202,
+      "raw_pct": 9.516,
+      "real": 15251,
+      "real_pct": 9.872
+    },
+    {
+      "id": "indeedeef",
+      "name": "Indeedee-F",
+      "rank": 18,
+      "usage_pct": 10.27413,
+      "raw": 39328,
+      "raw_pct": 11.994,
+      "real": 22270,
+      "real_pct": 14.415
+    },
+    {
+      "id": "froslassmega",
+      "name": "Froslass-Mega",
+      "rank": 19,
+      "usage_pct": 9.23498,
+      "raw": 27245,
+      "raw_pct": 8.309,
+      "real": 9274,
+      "real_pct": 6.003
+    },
+    {
+      "id": "pelipper",
+      "name": "Pelipper",
+      "rank": 20,
+      "usage_pct": 8.70362,
+      "raw": 35853,
+      "raw_pct": 10.934,
+      "real": 22925,
+      "real_pct": 14.839
+    },
+    {
+      "id": "sinistcha",
+      "name": "Sinistcha",
+      "rank": 21,
+      "usage_pct": 8.55957,
+      "raw": 35360,
+      "raw_pct": 10.784,
+      "real": 18330,
+      "real_pct": 11.865
+    },
+    {
+      "id": "volcarona",
+      "name": "Volcarona",
+      "rank": 22,
+      "usage_pct": 8.4665,
+      "raw": 27710,
+      "raw_pct": 8.451,
+      "real": 12336,
+      "real_pct": 7.985
+    },
+    {
+      "id": "arcaninehisui",
+      "name": "Arcanine-Hisui",
+      "rank": 23,
+      "usage_pct": 8.41907,
+      "raw": 23675,
+      "raw_pct": 7.22,
+      "real": 12532,
+      "real_pct": 8.112
+    },
+    {
+      "id": "venusaur",
+      "name": "Venusaur",
+      "rank": 24,
+      "usage_pct": 7.45758,
+      "raw": 19387,
+      "raw_pct": 5.912,
+      "real": 8138,
+      "real_pct": 5.268
+    },
+    {
+      "id": "gengarmega",
+      "name": "Gengar-Mega",
+      "rank": 25,
+      "usage_pct": 6.93292,
+      "raw": 21997,
+      "raw_pct": 6.708,
+      "real": 10551,
+      "real_pct": 6.83
+    },
+    {
+      "id": "dragonitemega",
+      "name": "Dragonite-Mega",
+      "rank": 26,
+      "usage_pct": 6.92319,
+      "raw": 15771,
+      "raw_pct": 4.81,
+      "real": 5295,
+      "real_pct": 3.427
+    },
+    {
+      "id": "primarina",
+      "name": "Primarina",
+      "rank": 27,
+      "usage_pct": 6.52052,
+      "raw": 23789,
+      "raw_pct": 7.255,
+      "real": 11842,
+      "real_pct": 7.665
+    },
+    {
+      "id": "delphoxmega",
+      "name": "Delphox-Mega",
+      "rank": 28,
+      "usage_pct": 6.29311,
+      "raw": 19747,
+      "raw_pct": 6.022,
+      "real": 6478,
+      "real_pct": 4.193
+    },
+    {
+      "id": "tyranitarmega",
+      "name": "Tyranitar-Mega",
+      "rank": 29,
+      "usage_pct": 5.93961,
+      "raw": 25052,
+      "raw_pct": 7.64,
+      "real": 13171,
+      "real_pct": 8.526
+    },
+    {
+      "id": "golisopodmega",
+      "name": "Golisopod-Mega",
+      "rank": 30,
+      "usage_pct": 5.54494,
+      "raw": 24383,
+      "raw_pct": 7.436,
+      "real": 9280,
+      "real_pct": 6.007
+    },
+    {
+      "id": "excadrill",
+      "name": "Excadrill",
+      "rank": 31,
+      "usage_pct": 5.47642,
+      "raw": 22326,
+      "raw_pct": 6.809,
+      "real": 11980,
+      "real_pct": 7.755
+    },
+    {
+      "id": "garchompmegaz",
+      "name": "Garchomp-Mega-Z",
+      "rank": 32,
+      "usage_pct": 5.33088,
+      "raw": 22675,
+      "raw_pct": 6.915,
+      "real": 8871,
+      "real_pct": 5.742
+    },
+    {
+      "id": "gardevoirmega",
+      "name": "Gardevoir-Mega",
+      "rank": 33,
+      "usage_pct": 5.29434,
+      "raw": 15604,
+      "raw_pct": 4.759,
+      "real": 6289,
+      "real_pct": 4.071
+    },
+    {
+      "id": "armarouge",
+      "name": "Armarouge",
+      "rank": 34,
+      "usage_pct": 5.25698,
+      "raw": 13392,
+      "raw_pct": 4.084,
+      "real": 6683,
+      "real_pct": 4.326
+    },
+    {
+      "id": "grimmsnarl",
+      "name": "Grimmsnarl",
+      "rank": 35,
+      "usage_pct": 4.53622,
+      "raw": 15691,
+      "raw_pct": 4.785,
+      "real": 7247,
+      "real_pct": 4.691
+    },
+    {
+      "id": "cameruptmega",
+      "name": "Camerupt-Mega",
+      "rank": 36,
+      "usage_pct": 4.02367,
+      "raw": 14548,
+      "raw_pct": 4.437,
+      "real": 7414,
+      "real_pct": 4.799
+    },
+    {
+      "id": "raichumegax",
+      "name": "Raichu-Mega-X",
+      "rank": 37,
+      "usage_pct": 3.72445,
+      "raw": 15127,
+      "raw_pct": 4.613,
+      "real": 5927,
+      "real_pct": 3.837
+    },
+    {
+      "id": "kommoo",
+      "name": "Kommo-o",
+      "rank": 38,
+      "usage_pct": 3.62431,
+      "raw": 10500,
+      "raw_pct": 3.202,
+      "real": 4151,
+      "real_pct": 2.687
+    },
+    {
+      "id": "glimmora",
+      "name": "Glimmora",
+      "rank": 39,
+      "usage_pct": 3.11874,
+      "raw": 9715,
+      "raw_pct": 2.963,
+      "real": 5295,
+      "real_pct": 3.427
+    },
+    {
+      "id": "basculegionf",
+      "name": "Basculegion-F",
+      "rank": 40,
+      "usage_pct": 3.09286,
+      "raw": 11542,
+      "raw_pct": 3.52,
+      "real": 6590,
+      "real_pct": 4.266
+    },
+    {
+      "id": "politoed",
+      "name": "Politoed",
+      "rank": 41,
+      "usage_pct": 2.95001,
+      "raw": 13356,
+      "raw_pct": 4.073,
+      "real": 7937,
+      "real_pct": 5.138
+    },
+    {
+      "id": "swampertmega",
+      "name": "Swampert-Mega",
+      "rank": 42,
+      "usage_pct": 2.92375,
+      "raw": 10838,
+      "raw_pct": 3.305,
+      "real": 4434,
+      "real_pct": 2.87
+    },
+    {
+      "id": "aerodactylmega",
+      "name": "Aerodactyl-Mega",
+      "rank": 43,
+      "usage_pct": 2.83125,
+      "raw": 7060,
+      "raw_pct": 2.153,
+      "real": 1735,
+      "real_pct": 1.123
+    },
+    {
+      "id": "torkoal",
+      "name": "Torkoal",
+      "rank": 44,
+      "usage_pct": 2.72833,
+      "raw": 10311,
+      "raw_pct": 3.145,
+      "real": 5643,
+      "real_pct": 3.653
+    },
+    {
+      "id": "hippowdon",
+      "name": "Hippowdon",
+      "rank": 45,
+      "usage_pct": 2.54034,
+      "raw": 6756,
+      "raw_pct": 2.06,
+      "real": 3304,
+      "real_pct": 2.139
+    },
+    {
+      "id": "indeedee",
+      "name": "Indeedee",
+      "rank": 46,
+      "usage_pct": 2.51737,
+      "raw": 10857,
+      "raw_pct": 3.311,
+      "real": 5647,
+      "real_pct": 3.655
+    },
+    {
+      "id": "glimmoramega",
+      "name": "Glimmora-Mega",
+      "rank": 47,
+      "usage_pct": 2.37821,
+      "raw": 8629,
+      "raw_pct": 2.632,
+      "real": 3774,
+      "real_pct": 2.443
+    },
+    {
+      "id": "toxapex",
+      "name": "Toxapex",
+      "rank": 48,
+      "usage_pct": 2.33622,
+      "raw": 6965,
+      "raw_pct": 2.124,
+      "real": 3133,
+      "real_pct": 2.028
+    },
+    {
+      "id": "vivillon",
+      "name": "Vivillon",
+      "rank": 49,
+      "usage_pct": 2.09111,
+      "raw": 5095,
+      "raw_pct": 1.554,
+      "real": 2043,
+      "real_pct": 1.322
+    },
+    {
+      "id": "garchompmega",
+      "name": "Garchomp-Mega",
+      "rank": 50,
+      "usage_pct": 1.73147,
+      "raw": 4598,
+      "raw_pct": 1.402,
+      "real": 1894,
+      "real_pct": 1.226
+    },
+    {
+      "id": "blastoisemega",
+      "name": "Blastoise-Mega",
+      "rank": 51,
+      "usage_pct": 1.6946,
+      "raw": 5270,
+      "raw_pct": 1.607,
+      "real": 1683,
+      "real_pct": 1.089
+    },
+    {
+      "id": "metagrossmega",
+      "name": "Metagross-Mega",
+      "rank": 52,
+      "usage_pct": 1.67616,
+      "raw": 6764,
+      "raw_pct": 2.063,
+      "real": 2280,
+      "real_pct": 1.476
+    },
+    {
+      "id": "annihilape",
+      "name": "Annihilape",
+      "rank": 53,
+      "usage_pct": 1.6279,
+      "raw": 8305,
+      "raw_pct": 2.533,
+      "real": 3884,
+      "real_pct": 2.514
+    },
+    {
+      "id": "scovillainmega",
+      "name": "Scovillain-Mega",
+      "rank": 54,
+      "usage_pct": 1.30874,
+      "raw": 4222,
+      "raw_pct": 1.288,
+      "real": 1209,
+      "real_pct": 0.783
+    },
+    {
+      "id": "lycanrocdusk",
+      "name": "Lycanroc-Dusk",
+      "rank": 55,
+      "usage_pct": 1.23656,
+      "raw": 3208,
+      "raw_pct": 0.978,
+      "real": 1202,
+      "real_pct": 0.778
+    },
+    {
+      "id": "venusaurmega",
+      "name": "Venusaur-Mega",
+      "rank": 56,
+      "usage_pct": 1.07397,
+      "raw": 3617,
+      "raw_pct": 1.103,
+      "real": 1675,
+      "real_pct": 1.084
+    },
+    {
+      "id": "blazikenmega",
+      "name": "Blaziken-Mega",
+      "rank": 57,
+      "usage_pct": 1.04494,
+      "raw": 4514,
+      "raw_pct": 1.377,
+      "real": 1889,
+      "real_pct": 1.223
+    },
+    {
+      "id": "ceruledge",
+      "name": "Ceruledge",
+      "rank": 58,
+      "usage_pct": 1.04134,
+      "raw": 4073,
+      "raw_pct": 1.242,
+      "real": 2110,
+      "real_pct": 1.366
+    },
+    {
+      "id": "aegislash",
+      "name": "Aegislash",
+      "rank": 59,
+      "usage_pct": 1.03184,
+      "raw": 2626,
+      "raw_pct": 0.801,
+      "real": 993,
+      "real_pct": 0.643
+    },
+    {
+      "id": "hydreigon",
+      "name": "Hydreigon",
+      "rank": 60,
+      "usage_pct": 0.97518,
+      "raw": 4376,
+      "raw_pct": 1.335,
+      "real": 2015,
+      "real_pct": 1.304
+    },
+    {
+      "id": "ninetalesalola",
+      "name": "Ninetales-Alola",
+      "rank": 61,
+      "usage_pct": 0.86897,
+      "raw": 5856,
+      "raw_pct": 1.786,
+      "real": 2440,
+      "real_pct": 1.579
+    },
+    {
+      "id": "kangaskhanmega",
+      "name": "Kangaskhan-Mega",
+      "rank": 62,
+      "usage_pct": 0.78123,
+      "raw": 1620,
+      "raw_pct": 0.494,
+      "real": 647,
+      "real_pct": 0.419
+    },
+    {
+      "id": "pyroarmega",
+      "name": "Pyroar-Mega",
+      "rank": 63,
+      "usage_pct": 0.71877,
+      "raw": 2574,
+      "raw_pct": 0.785,
+      "real": 919,
+      "real_pct": 0.595
+    },
+    {
+      "id": "dragapult",
+      "name": "Dragapult",
+      "rank": 64,
+      "usage_pct": 0.69624,
+      "raw": 3271,
+      "raw_pct": 0.998,
+      "real": 1422,
+      "real_pct": 0.92
+    },
+    {
+      "id": "clefable",
+      "name": "Clefable",
+      "rank": 65,
+      "usage_pct": 0.6802,
+      "raw": 2443,
+      "raw_pct": 0.745,
+      "real": 1139,
+      "real_pct": 0.737
+    },
+    {
+      "id": "maushold",
+      "name": "Maushold",
+      "rank": 66,
+      "usage_pct": 0.67163,
+      "raw": 4378,
+      "raw_pct": 1.335,
+      "real": 1981,
+      "real_pct": 1.282
+    },
+    {
+      "id": "barbaraclemega",
+      "name": "Barbaracle-Mega",
+      "rank": 67,
+      "usage_pct": 0.65316,
+      "raw": 747,
+      "raw_pct": 0.228,
+      "real": 369,
+      "real_pct": 0.239
+    },
+    {
+      "id": "corviknight",
+      "name": "Corviknight",
+      "rank": 68,
+      "usage_pct": 0.62608,
+      "raw": 4032,
+      "raw_pct": 1.23,
+      "real": 1630,
+      "real_pct": 1.055
+    },
+    {
+      "id": "absolmegaz",
+      "name": "Absol-Mega-Z",
+      "rank": 69,
+      "usage_pct": 0.61212,
+      "raw": 3644,
+      "raw_pct": 1.111,
+      "real": 1128,
+      "real_pct": 0.73
+    },
+    {
+      "id": "talonflame",
+      "name": "Talonflame",
+      "rank": 70,
+      "usage_pct": 0.59391,
+      "raw": 4308,
+      "raw_pct": 1.314,
+      "real": 1762,
+      "real_pct": 1.141
+    },
+    {
+      "id": "espathra",
+      "name": "Espathra",
+      "rank": 71,
+      "usage_pct": 0.59249,
+      "raw": 3663,
+      "raw_pct": 1.117,
+      "real": 1852,
+      "real_pct": 1.199
+    },
+    {
+      "id": "baxcaliburmega",
+      "name": "Baxcalibur-Mega",
+      "rank": 72,
+      "usage_pct": 0.56742,
+      "raw": 4235,
+      "raw_pct": 1.292,
+      "real": 1481,
+      "real_pct": 0.959
+    },
+    {
+      "id": "drampa",
+      "name": "Drampa",
+      "rank": 73,
+      "usage_pct": 0.5472,
+      "raw": 2322,
+      "raw_pct": 0.708,
+      "real": 874,
+      "real_pct": 0.566
+    },
+    {
+      "id": "dragonite",
+      "name": "Dragonite",
+      "rank": 74,
+      "usage_pct": 0.46215,
+      "raw": 2346,
+      "raw_pct": 0.715,
+      "real": 831,
+      "real_pct": 0.538
+    },
+    {
+      "id": "arcanine",
+      "name": "Arcanine",
+      "rank": 75,
+      "usage_pct": 0.44605,
+      "raw": 688,
+      "raw_pct": 0.21,
+      "real": 327,
+      "real_pct": 0.212
+    },
+    {
+      "id": "tsareena",
+      "name": "Tsareena",
+      "rank": 76,
+      "usage_pct": 0.4287,
+      "raw": 1947,
+      "raw_pct": 0.594,
+      "real": 944,
+      "real_pct": 0.611
+    },
+    {
+      "id": "runerigus",
+      "name": "Runerigus",
+      "rank": 77,
+      "usage_pct": 0.41373,
+      "raw": 1176,
+      "raw_pct": 0.359,
+      "real": 425,
+      "real_pct": 0.275
+    },
+    {
+      "id": "pawmot",
+      "name": "Pawmot",
+      "rank": 78,
+      "usage_pct": 0.39911,
+      "raw": 2097,
+      "raw_pct": 0.64,
+      "real": 1110,
+      "real_pct": 0.718
+    },
+    {
+      "id": "mamoswine",
+      "name": "Mamoswine",
+      "rank": 79,
+      "usage_pct": 0.39794,
+      "raw": 2709,
+      "raw_pct": 0.826,
+      "real": 1293,
+      "real_pct": 0.837
+    },
+    {
+      "id": "mawilemega",
+      "name": "Mawile-Mega",
+      "rank": 80,
+      "usage_pct": 0.39528,
+      "raw": 2856,
+      "raw_pct": 0.871,
+      "real": 1205,
+      "real_pct": 0.78
+    },
+    {
+      "id": "rotomwash",
+      "name": "Rotom-Wash",
+      "rank": 81,
+      "usage_pct": 0.39266,
+      "raw": 3247,
+      "raw_pct": 0.99,
+      "real": 1585,
+      "real_pct": 1.026
+    },
+    {
+      "id": "hatterene",
+      "name": "Hatterene",
+      "rank": 82,
+      "usage_pct": 0.39233,
+      "raw": 3924,
+      "raw_pct": 1.197,
+      "real": 1851,
+      "real_pct": 1.198
+    },
+    {
+      "id": "houndstone",
+      "name": "Houndstone",
+      "rank": 83,
+      "usage_pct": 0.38956,
+      "raw": 1847,
+      "raw_pct": 0.563,
+      "real": 856,
+      "real_pct": 0.554
+    },
+    {
+      "id": "tyranitar",
+      "name": "Tyranitar",
+      "rank": 84,
+      "usage_pct": 0.35199,
+      "raw": 2514,
+      "raw_pct": 0.767,
+      "real": 1322,
+      "real_pct": 0.856
+    },
+    {
+      "id": "alakazammega",
+      "name": "Alakazam-Mega",
+      "rank": 85,
+      "usage_pct": 0.33438,
+      "raw": 1958,
+      "raw_pct": 0.597,
+      "real": 672,
+      "real_pct": 0.435
+    },
+    {
+      "id": "ninetales",
+      "name": "Ninetales",
+      "rank": 86,
+      "usage_pct": 0.31314,
+      "raw": 802,
+      "raw_pct": 0.245,
+      "real": 383,
+      "real_pct": 0.248
+    },
+    {
+      "id": "samurotthisui",
+      "name": "Samurott-Hisui",
+      "rank": 87,
+      "usage_pct": 0.30476,
+      "raw": 862,
+      "raw_pct": 0.263,
+      "real": 360,
+      "real_pct": 0.233
+    },
+    {
+      "id": "gliscor",
+      "name": "Gliscor",
+      "rank": 88,
+      "usage_pct": 0.29646,
+      "raw": 2487,
+      "raw_pct": 0.758,
+      "real": 1122,
+      "real_pct": 0.726
+    },
+    {
+      "id": "meowsticfmega",
+      "name": "Meowstic-F-Mega",
+      "rank": 89,
+      "usage_pct": 0.26762,
+      "raw": 1421,
+      "raw_pct": 0.433,
+      "real": 534,
+      "real_pct": 0.346
+    },
+    {
+      "id": "baxcalibur",
+      "name": "Baxcalibur",
+      "rank": 90,
+      "usage_pct": 0.26673,
+      "raw": 1135,
+      "raw_pct": 0.346,
+      "real": 493,
+      "real_pct": 0.319
+    },
+    {
+      "id": "chandelure",
+      "name": "Chandelure",
+      "rank": 91,
+      "usage_pct": 0.24271,
+      "raw": 709,
+      "raw_pct": 0.216,
+      "real": 366,
+      "real_pct": 0.237
+    },
+    {
+      "id": "snorlax",
+      "name": "Snorlax",
+      "rank": 92,
+      "usage_pct": 0.22952,
+      "raw": 1300,
+      "raw_pct": 0.396,
+      "real": 626,
+      "real_pct": 0.405
+    },
+    {
+      "id": "rhyperior",
+      "name": "Rhyperior",
+      "rank": 93,
+      "usage_pct": 0.21815,
+      "raw": 943,
+      "raw_pct": 0.288,
+      "real": 460,
+      "real_pct": 0.298
+    },
+    {
+      "id": "lucariomegaz",
+      "name": "Lucario-Mega-Z",
+      "rank": 94,
+      "usage_pct": 0.21738,
+      "raw": 3300,
+      "raw_pct": 1.006,
+      "real": 1066,
+      "real_pct": 0.69
+    },
+    {
+      "id": "mudsdale",
+      "name": "Mudsdale",
+      "rank": 95,
+      "usage_pct": 0.2101,
+      "raw": 935,
+      "raw_pct": 0.285,
+      "real": 505,
+      "real_pct": 0.327
+    },
+    {
+      "id": "zoroarkhisui",
+      "name": "Zoroark-Hisui",
+      "rank": 96,
+      "usage_pct": 0.20963,
+      "raw": 1408,
+      "raw_pct": 0.429,
+      "real": 442,
+      "real_pct": 0.286
+    },
+    {
+      "id": "lopunnymega",
+      "name": "Lopunny-Mega",
+      "rank": 97,
+      "usage_pct": 0.20843,
+      "raw": 1602,
+      "raw_pct": 0.489,
+      "real": 629,
+      "real_pct": 0.407
+    },
+    {
+      "id": "typhlosionhisui",
+      "name": "Typhlosion-Hisui",
+      "rank": 98,
+      "usage_pct": 0.19527,
+      "raw": 1582,
+      "raw_pct": 0.482,
+      "real": 746,
+      "real_pct": 0.483
+    },
+    {
+      "id": "swampert",
+      "name": "Swampert",
+      "rank": 99,
+      "usage_pct": 0.19169,
+      "raw": 951,
+      "raw_pct": 0.29,
+      "real": 507,
+      "real_pct": 0.328
+    },
+    {
+      "id": "kleavor",
+      "name": "Kleavor",
+      "rank": 100,
+      "usage_pct": 0.17389,
+      "raw": 1257,
+      "raw_pct": 0.383,
+      "real": 578,
+      "real_pct": 0.374
+    },
+    {
+      "id": "sableye",
+      "name": "Sableye",
+      "rank": 101,
+      "usage_pct": 0.16672,
+      "raw": 3132,
+      "raw_pct": 0.955,
+      "real": 1377,
+      "real_pct": 0.891
+    },
+    {
+      "id": "drampamega",
+      "name": "Drampa-Mega",
+      "rank": 102,
+      "usage_pct": 0.16557,
+      "raw": 1154,
+      "raw_pct": 0.352,
+      "real": 450,
+      "real_pct": 0.291
+    },
+    {
+      "id": "beedrillmega",
+      "name": "Beedrill-Mega",
+      "rank": 103,
+      "usage_pct": 0.1615,
+      "raw": 837,
+      "raw_pct": 0.255,
+      "real": 369,
+      "real_pct": 0.239
+    },
+    {
+      "id": "starmiemega",
+      "name": "Starmie-Mega",
+      "rank": 104,
+      "usage_pct": 0.15426,
+      "raw": 1838,
+      "raw_pct": 0.561,
+      "real": 708,
+      "real_pct": 0.458
+    },
+    {
+      "id": "grapploct",
+      "name": "Grapploct",
+      "rank": 105,
+      "usage_pct": 0.1512,
+      "raw": 1094,
+      "raw_pct": 0.334,
+      "real": 428,
+      "real_pct": 0.277
+    },
+    {
+      "id": "meganiummega",
+      "name": "Meganium-Mega",
+      "rank": 106,
+      "usage_pct": 0.14987,
+      "raw": 2063,
+      "raw_pct": 0.629,
+      "real": 751,
+      "real_pct": 0.486
+    },
+    {
+      "id": "staraptor",
+      "name": "Staraptor",
+      "rank": 107,
+      "usage_pct": 0.14891,
+      "raw": 609,
+      "raw_pct": 0.186,
+      "real": 295,
+      "real_pct": 0.191
+    },
+    {
+      "id": "scrafty",
+      "name": "Scrafty",
+      "rank": 108,
+      "usage_pct": 0.14871,
+      "raw": 702,
+      "raw_pct": 0.214,
+      "real": 326,
+      "real_pct": 0.211
+    },
+    {
+      "id": "scraftymega",
+      "name": "Scrafty-Mega",
+      "rank": 109,
+      "usage_pct": 0.14538,
+      "raw": 1277,
+      "raw_pct": 0.389,
+      "real": 483,
+      "real_pct": 0.313
+    },
+    {
+      "id": "blaziken",
+      "name": "Blaziken",
+      "rank": 110,
+      "usage_pct": 0.13943,
+      "raw": 1751,
+      "raw_pct": 0.534,
+      "real": 859,
+      "real_pct": 0.556
+    },
+    {
+      "id": "weavile",
+      "name": "Weavile",
+      "rank": 111,
+      "usage_pct": 0.13924,
+      "raw": 1136,
+      "raw_pct": 0.346,
+      "real": 473,
+      "real_pct": 0.306
+    },
+    {
+      "id": "altaria",
+      "name": "Altaria",
+      "rank": 112,
+      "usage_pct": 0.13385,
+      "raw": 780,
+      "raw_pct": 0.238,
+      "real": 247,
+      "real_pct": 0.16
+    },
+    {
+      "id": "aerodactyl",
+      "name": "Aerodactyl",
+      "rank": 113,
+      "usage_pct": 0.12646,
+      "raw": 2133,
+      "raw_pct": 0.65,
+      "real": 794,
+      "real_pct": 0.514
+    },
+    {
+      "id": "medichammega",
+      "name": "Medicham-Mega",
+      "rank": 114,
+      "usage_pct": 0.12625,
+      "raw": 206,
+      "raw_pct": 0.063,
+      "real": 76,
+      "real_pct": 0.049
+    },
+    {
+      "id": "rotomheat",
+      "name": "Rotom-Heat",
+      "rank": 115,
+      "usage_pct": 0.12515,
+      "raw": 2362,
+      "raw_pct": 0.72,
+      "real": 1143,
+      "real_pct": 0.74
+    },
+    {
+      "id": "sceptilemega",
+      "name": "Sceptile-Mega",
+      "rank": 116,
+      "usage_pct": 0.11856,
+      "raw": 2309,
+      "raw_pct": 0.704,
+      "real": 814,
+      "real_pct": 0.527
+    },
+    {
+      "id": "charizardmegax",
+      "name": "Charizard-Mega-X",
+      "rank": 117,
+      "usage_pct": 0.11074,
+      "raw": 1015,
+      "raw_pct": 0.31,
+      "real": 362,
+      "real_pct": 0.234
+    },
+    {
+      "id": "ampharosmega",
+      "name": "Ampharos-Mega",
+      "rank": 118,
+      "usage_pct": 0.08831,
+      "raw": 737,
+      "raw_pct": 0.225,
+      "real": 329,
+      "real_pct": 0.213
+    },
+    {
+      "id": "azumarill",
+      "name": "Azumarill",
+      "rank": 119,
+      "usage_pct": 0.08459,
+      "raw": 493,
+      "raw_pct": 0.15,
+      "real": 216,
+      "real_pct": 0.14
+    },
+    {
+      "id": "gallade",
+      "name": "Gallade",
+      "rank": 120,
+      "usage_pct": 0.08456,
+      "raw": 1475,
+      "raw_pct": 0.45,
+      "real": 761,
+      "real_pct": 0.493
+    },
+    {
+      "id": "meowscarada",
+      "name": "Meowscarada",
+      "rank": 121,
+      "usage_pct": 0.08402,
+      "raw": 1187,
+      "raw_pct": 0.362,
+      "real": 523,
+      "real_pct": 0.339
+    },
+    {
+      "id": "pidgeotmega",
+      "name": "Pidgeot-Mega",
+      "rank": 122,
+      "usage_pct": 0.08394,
+      "raw": 252,
+      "raw_pct": 0.077,
+      "real": 76,
+      "real_pct": 0.049
+    },
+    {
+      "id": "slowkinggalar",
+      "name": "Slowking-Galar",
+      "rank": 123,
+      "usage_pct": 0.08261,
+      "raw": 961,
+      "raw_pct": 0.293,
+      "real": 514,
+      "real_pct": 0.333
+    },
+    {
+      "id": "raichu",
+      "name": "Raichu",
+      "rank": 124,
+      "usage_pct": 0.08193,
+      "raw": 1040,
+      "raw_pct": 0.317,
+      "real": 420,
+      "real_pct": 0.272
+    },
+    {
+      "id": "chandeluremega",
+      "name": "Chandelure-Mega",
+      "rank": 125,
+      "usage_pct": 0.07431,
+      "raw": 926,
+      "raw_pct": 0.282,
+      "real": 393,
+      "real_pct": 0.254
+    },
+    {
+      "id": "palafin",
+      "name": "Palafin",
+      "rank": 126,
+      "usage_pct": 0.07245,
+      "raw": 1407,
+      "raw_pct": 0.429,
+      "real": 801,
+      "real_pct": 0.518
+    },
+    {
+      "id": "kangaskhan",
+      "name": "Kangaskhan",
+      "rank": 127,
+      "usage_pct": 0.07016,
+      "raw": 722,
+      "raw_pct": 0.22,
+      "real": 353,
+      "real_pct": 0.228
+    },
+    {
+      "id": "taurospaldeaaqua",
+      "name": "Tauros-Paldea-Aqua",
+      "rank": 128,
+      "usage_pct": 0.06995,
+      "raw": 298,
+      "raw_pct": 0.091,
+      "real": 112,
+      "real_pct": 0.072
+    },
+    {
+      "id": "altariamega",
+      "name": "Altaria-Mega",
+      "rank": 129,
+      "usage_pct": 0.06548,
+      "raw": 929,
+      "raw_pct": 0.283,
+      "real": 362,
+      "real_pct": 0.234
+    },
+    {
+      "id": "scizormega",
+      "name": "Scizor-Mega",
+      "rank": 130,
+      "usage_pct": 0.06095,
+      "raw": 816,
+      "raw_pct": 0.249,
+      "real": 270,
+      "real_pct": 0.175
+    },
+    {
+      "id": "gyaradosmega",
+      "name": "Gyarados-Mega",
+      "rank": 131,
+      "usage_pct": 0.05844,
+      "raw": 963,
+      "raw_pct": 0.294,
+      "real": 371,
+      "real_pct": 0.24
+    },
+    {
+      "id": "hawluchamega",
+      "name": "Hawlucha-Mega",
+      "rank": 132,
+      "usage_pct": 0.05674,
+      "raw": 663,
+      "raw_pct": 0.202,
+      "real": 310,
+      "real_pct": 0.201
+    },
+    {
+      "id": "slowbromega",
+      "name": "Slowbro-Mega",
+      "rank": 133,
+      "usage_pct": 0.05663,
+      "raw": 544,
+      "raw_pct": 0.166,
+      "real": 201,
+      "real_pct": 0.13
+    },
+    {
+      "id": "heliolisk",
+      "name": "Heliolisk",
+      "rank": 134,
+      "usage_pct": 0.05553,
+      "raw": 755,
+      "raw_pct": 0.23,
+      "real": 309,
+      "real_pct": 0.2
+    },
+    {
+      "id": "chesnaughtmega",
+      "name": "Chesnaught-Mega",
+      "rank": 135,
+      "usage_pct": 0.05346,
+      "raw": 881,
+      "raw_pct": 0.269,
+      "real": 283,
+      "real_pct": 0.183
+    },
+    {
+      "id": "empoleon",
+      "name": "Empoleon",
+      "rank": 136,
+      "usage_pct": 0.05222,
+      "raw": 1313,
+      "raw_pct": 0.4,
+      "real": 532,
+      "real_pct": 0.344
+    },
+    {
+      "id": "mimikyu",
+      "name": "Mimikyu",
+      "rank": 137,
+      "usage_pct": 0.05092,
+      "raw": 1139,
+      "raw_pct": 0.347,
+      "real": 465,
+      "real_pct": 0.301
+    },
+    {
+      "id": "pincurchin",
+      "name": "Pincurchin",
+      "rank": 138,
+      "usage_pct": 0.04884,
+      "raw": 716,
+      "raw_pct": 0.218,
+      "real": 326,
+      "real_pct": 0.211
+    },
+    {
+      "id": "umbreon",
+      "name": "Umbreon",
+      "rank": 139,
+      "usage_pct": 0.04878,
+      "raw": 590,
+      "raw_pct": 0.18,
+      "real": 267,
+      "real_pct": 0.173
+    },
+    {
+      "id": "salamence",
+      "name": "Salamence",
+      "rank": 140,
+      "usage_pct": 0.04785,
+      "raw": 527,
+      "raw_pct": 0.161,
+      "real": 197,
+      "real_pct": 0.128
+    },
+    {
+      "id": "vanilluxe",
+      "name": "Vanilluxe",
+      "rank": 141,
+      "usage_pct": 0.04713,
+      "raw": 668,
+      "raw_pct": 0.204,
+      "real": 295,
+      "real_pct": 0.191
+    },
+    {
+      "id": "clefablemega",
+      "name": "Clefable-Mega",
+      "rank": 142,
+      "usage_pct": 0.04519,
+      "raw": 472,
+      "raw_pct": 0.144,
+      "real": 166,
+      "real_pct": 0.107
+    },
+    {
+      "id": "klefki",
+      "name": "Klefki",
+      "rank": 143,
+      "usage_pct": 0.04335,
+      "raw": 999,
+      "raw_pct": 0.305,
+      "real": 467,
+      "real_pct": 0.302
+    },
+    {
+      "id": "aggronmega",
+      "name": "Aggron-Mega",
+      "rank": 144,
+      "usage_pct": 0.04297,
+      "raw": 801,
+      "raw_pct": 0.244,
+      "real": 282,
+      "real_pct": 0.183
+    },
+    {
+      "id": "glaceon",
+      "name": "Glaceon",
+      "rank": 145,
+      "usage_pct": 0.0425,
+      "raw": 362,
+      "raw_pct": 0.11,
+      "real": 141,
+      "real_pct": 0.091
+    },
+    {
+      "id": "vileplume",
+      "name": "Vileplume",
+      "rank": 146,
+      "usage_pct": 0.04214,
+      "raw": 372,
+      "raw_pct": 0.113,
+      "real": 148,
+      "real_pct": 0.096
+    },
+    {
+      "id": "manectricmega",
+      "name": "Manectric-Mega",
+      "rank": 147,
+      "usage_pct": 0.04093,
+      "raw": 543,
+      "raw_pct": 0.166,
+      "real": 223,
+      "real_pct": 0.144
+    },
+    {
+      "id": "golurk",
+      "name": "Golurk",
+      "rank": 148,
+      "usage_pct": 0.04045,
+      "raw": 285,
+      "raw_pct": 0.087,
+      "real": 129,
+      "real_pct": 0.084
+    },
+    {
+      "id": "crabominablemega",
+      "name": "Crabominable-Mega",
+      "rank": 149,
+      "usage_pct": 0.03749,
+      "raw": 650,
+      "raw_pct": 0.198,
+      "real": 256,
+      "real_pct": 0.166
+    },
+    {
+      "id": "gallademega",
+      "name": "Gallade-Mega",
+      "rank": 150,
+      "usage_pct": 0.03732,
+      "raw": 343,
+      "raw_pct": 0.105,
+      "real": 122,
+      "real_pct": 0.079
+    },
+    {
+      "id": "overqwil",
+      "name": "Overqwil",
+      "rank": 151,
+      "usage_pct": 0.03687,
+      "raw": 803,
+      "raw_pct": 0.245,
+      "real": 426,
+      "real_pct": 0.276
+    },
+    {
+      "id": "tinkaton",
+      "name": "Tinkaton",
+      "rank": 152,
+      "usage_pct": 0.03658,
+      "raw": 633,
+      "raw_pct": 0.193,
+      "real": 250,
+      "real_pct": 0.162
+    },
+    {
+      "id": "ditto",
+      "name": "Ditto",
+      "rank": 153,
+      "usage_pct": 0.03583,
+      "raw": 689,
+      "raw_pct": 0.21,
+      "real": 342,
+      "real_pct": 0.221
+    },
+    {
+      "id": "scizor",
+      "name": "Scizor",
+      "rank": 154,
+      "usage_pct": 0.03488,
+      "raw": 571,
+      "raw_pct": 0.174,
+      "real": 221,
+      "real_pct": 0.143
+    },
+    {
+      "id": "flapple",
+      "name": "Flapple",
+      "rank": 155,
+      "usage_pct": 0.03343,
+      "raw": 126,
+      "raw_pct": 0.038,
+      "real": 61,
+      "real_pct": 0.039
+    },
+    {
+      "id": "floetteeternal",
+      "name": "Floette-Eternal",
+      "rank": 156,
+      "usage_pct": 0.03307,
+      "raw": 181,
+      "raw_pct": 0.055,
+      "real": 77,
+      "real_pct": 0.05
+    },
+    {
+      "id": "skarmorymega",
+      "name": "Skarmory-Mega",
+      "rank": 157,
+      "usage_pct": 0.03292,
+      "raw": 704,
+      "raw_pct": 0.215,
+      "real": 223,
+      "real_pct": 0.144
+    },
+    {
+      "id": "taurospaldeablaze",
+      "name": "Tauros-Paldea-Blaze",
+      "rank": 158,
+      "usage_pct": 0.03054,
+      "raw": 371,
+      "raw_pct": 0.113,
+      "real": 200,
+      "real_pct": 0.129
+    },
+    {
+      "id": "heracrossmega",
+      "name": "Heracross-Mega",
+      "rank": 159,
+      "usage_pct": 0.03004,
+      "raw": 625,
+      "raw_pct": 0.191,
+      "real": 276,
+      "real_pct": 0.179
+    },
+    {
+      "id": "greninjamega",
+      "name": "Greninja-Mega",
+      "rank": 160,
+      "usage_pct": 0.0296,
+      "raw": 794,
+      "raw_pct": 0.242,
+      "real": 324,
+      "real_pct": 0.21
+    },
+    {
+      "id": "abomasnowmega",
+      "name": "Abomasnow-Mega",
+      "rank": 161,
+      "usage_pct": 0.02802,
+      "raw": 641,
+      "raw_pct": 0.195,
+      "real": 289,
+      "real_pct": 0.187
+    },
+    {
+      "id": "sirfetchd",
+      "name": "Sirfetch'd",
+      "rank": 162,
+      "usage_pct": 0.02801,
+      "raw": 628,
+      "raw_pct": 0.192,
+      "real": 255,
+      "real_pct": 0.165
+    },
+    {
+      "id": "dragalgemega",
+      "name": "Dragalge-Mega",
+      "rank": 163,
+      "usage_pct": 0.02758,
+      "raw": 849,
+      "raw_pct": 0.259,
+      "real": 434,
+      "real_pct": 0.281
+    },
+    {
+      "id": "victreebelmega",
+      "name": "Victreebel-Mega",
+      "rank": 164,
+      "usage_pct": 0.02606,
+      "raw": 227,
+      "raw_pct": 0.069,
+      "real": 90,
+      "real_pct": 0.058
+    },
+    {
+      "id": "lycanroc",
+      "name": "Lycanroc",
+      "rank": 165,
+      "usage_pct": 0.02602,
+      "raw": 156,
+      "raw_pct": 0.048,
+      "real": 69,
+      "real_pct": 0.045
+    },
+    {
+      "id": "luxray",
+      "name": "Luxray",
+      "rank": 166,
+      "usage_pct": 0.02558,
+      "raw": 83,
+      "raw_pct": 0.025,
+      "real": 37,
+      "real_pct": 0.024
+    },
+    {
+      "id": "houndoommega",
+      "name": "Houndoom-Mega",
+      "rank": 167,
+      "usage_pct": 0.02552,
+      "raw": 341,
+      "raw_pct": 0.104,
+      "real": 151,
+      "real_pct": 0.098
+    },
+    {
+      "id": "falinksmega",
+      "name": "Falinks-Mega",
+      "rank": 168,
+      "usage_pct": 0.0251,
+      "raw": 219,
+      "raw_pct": 0.067,
+      "real": 60,
+      "real_pct": 0.039
+    },
+    {
+      "id": "conkeldurr",
+      "name": "Conkeldurr",
+      "rank": 169,
+      "usage_pct": 0.02508,
+      "raw": 305,
+      "raw_pct": 0.093,
+      "real": 128,
+      "real_pct": 0.083
+    },
+    {
+      "id": "araquanid",
+      "name": "Araquanid",
+      "rank": 170,
+      "usage_pct": 0.02376,
+      "raw": 1217,
+      "raw_pct": 0.371,
+      "real": 574,
+      "real_pct": 0.372
+    },
+    {
+      "id": "decidueyehisui",
+      "name": "Decidueye-Hisui",
+      "rank": 171,
+      "usage_pct": 0.02259,
+      "raw": 345,
+      "raw_pct": 0.105,
+      "real": 137,
+      "real_pct": 0.089
+    },
+    {
+      "id": "greninja",
+      "name": "Greninja",
+      "rank": 172,
+      "usage_pct": 0.02229,
+      "raw": 346,
+      "raw_pct": 0.106,
+      "real": 161,
+      "real_pct": 0.104
+    },
+    {
+      "id": "hawlucha",
+      "name": "Hawlucha",
+      "rank": 173,
+      "usage_pct": 0.0215,
+      "raw": 504,
+      "raw_pct": 0.154,
+      "real": 214,
+      "real_pct": 0.139
+    },
+    {
+      "id": "eelektrossmega",
+      "name": "Eelektross-Mega",
+      "rank": 174,
+      "usage_pct": 0.02103,
+      "raw": 813,
+      "raw_pct": 0.248,
+      "real": 341,
+      "real_pct": 0.221
+    },
+    {
+      "id": "alcremie",
+      "name": "Alcremie",
+      "rank": 175,
+      "usage_pct": 0.02058,
+      "raw": 733,
+      "raw_pct": 0.224,
+      "real": 333,
+      "real_pct": 0.216
+    },
+    {
+      "id": "goodrahisui",
+      "name": "Goodra-Hisui",
+      "rank": 176,
+      "usage_pct": 0.02014,
+      "raw": 795,
+      "raw_pct": 0.242,
+      "real": 350,
+      "real_pct": 0.227
+    },
+    {
+      "id": "malamarmega",
+      "name": "Malamar-Mega",
+      "rank": 177,
+      "usage_pct": 0.01963,
+      "raw": 507,
+      "raw_pct": 0.155,
+      "real": 183,
+      "real_pct": 0.118
+    },
+    {
+      "id": "hydrapple",
+      "name": "Hydrapple",
+      "rank": 178,
+      "usage_pct": 0.01961,
+      "raw": 363,
+      "raw_pct": 0.111,
+      "real": 170,
+      "real_pct": 0.11
+    },
+    {
+      "id": "skeledirge",
+      "name": "Skeledirge",
+      "rank": 179,
+      "usage_pct": 0.0184,
+      "raw": 388,
+      "raw_pct": 0.118,
+      "real": 179,
+      "real_pct": 0.116
+    },
+    {
+      "id": "oranguru",
+      "name": "Oranguru",
+      "rank": 180,
+      "usage_pct": 0.01761,
+      "raw": 530,
+      "raw_pct": 0.162,
+      "real": 242,
+      "real_pct": 0.157
+    },
+    {
+      "id": "toxtricity",
+      "name": "Toxtricity",
+      "rank": 181,
+      "usage_pct": 0.01741,
+      "raw": 793,
+      "raw_pct": 0.242,
+      "real": 384,
+      "real_pct": 0.249
+    },
+    {
+      "id": "malamar",
+      "name": "Malamar",
+      "rank": 182,
+      "usage_pct": 0.01723,
+      "raw": 314,
+      "raw_pct": 0.096,
+      "real": 175,
+      "real_pct": 0.113
+    },
+    {
+      "id": "pikachu",
+      "name": "Pikachu",
+      "rank": 183,
+      "usage_pct": 0.01631,
+      "raw": 238,
+      "raw_pct": 0.073,
+      "real": 69,
+      "real_pct": 0.045
+    },
+    {
+      "id": "gyarados",
+      "name": "Gyarados",
+      "rank": 184,
+      "usage_pct": 0.01555,
+      "raw": 473,
+      "raw_pct": 0.144,
+      "real": 205,
+      "real_pct": 0.133
+    },
+    {
+      "id": "rotommow",
+      "name": "Rotom-Mow",
+      "rank": 185,
+      "usage_pct": 0.01531,
+      "raw": 143,
+      "raw_pct": 0.044,
+      "real": 47,
+      "real_pct": 0.03
+    },
+    {
+      "id": "orthworm",
+      "name": "Orthworm",
+      "rank": 186,
+      "usage_pct": 0.01529,
+      "raw": 375,
+      "raw_pct": 0.114,
+      "real": 180,
+      "real_pct": 0.117
+    },
+    {
+      "id": "goodra",
+      "name": "Goodra",
+      "rank": 187,
+      "usage_pct": 0.01426,
+      "raw": 199,
+      "raw_pct": 0.061,
+      "real": 61,
+      "real_pct": 0.039
+    },
+    {
+      "id": "perrserker",
+      "name": "Perrserker",
+      "rank": 188,
+      "usage_pct": 0.01406,
+      "raw": 140,
+      "raw_pct": 0.043,
+      "real": 65,
+      "real_pct": 0.042
+    },
+    {
+      "id": "audino",
+      "name": "Audino",
+      "rank": 189,
+      "usage_pct": 0.01398,
+      "raw": 162,
+      "raw_pct": 0.049,
+      "real": 86,
+      "real_pct": 0.056
+    },
+    {
+      "id": "trevenant",
+      "name": "Trevenant",
+      "rank": 190,
+      "usage_pct": 0.01378,
+      "raw": 164,
+      "raw_pct": 0.05,
+      "real": 48,
+      "real_pct": 0.031
+    },
+    {
+      "id": "espeon",
+      "name": "Espeon",
+      "rank": 191,
+      "usage_pct": 0.01332,
+      "raw": 161,
+      "raw_pct": 0.049,
+      "real": 59,
+      "real_pct": 0.038
+    },
+    {
+      "id": "pangoro",
+      "name": "Pangoro",
+      "rank": 192,
+      "usage_pct": 0.01289,
+      "raw": 103,
+      "raw_pct": 0.031,
+      "real": 40,
+      "real_pct": 0.026
+    },
+    {
+      "id": "raichualola",
+      "name": "Raichu-Alola",
+      "rank": 193,
+      "usage_pct": 0.01226,
+      "raw": 444,
+      "raw_pct": 0.135,
+      "real": 119,
+      "real_pct": 0.077
+    },
+    {
+      "id": "scolipedemega",
+      "name": "Scolipede-Mega",
+      "rank": 194,
+      "usage_pct": 0.0115,
+      "raw": 228,
+      "raw_pct": 0.07,
+      "real": 80,
+      "real_pct": 0.052
+    },
+    {
+      "id": "wigglytuff",
+      "name": "Wigglytuff",
+      "rank": 195,
+      "usage_pct": 0.01147,
+      "raw": 232,
+      "raw_pct": 0.071,
+      "real": 68,
+      "real_pct": 0.044
+    },
+    {
+      "id": "wyrdeer",
+      "name": "Wyrdeer",
+      "rank": 196,
+      "usage_pct": 0.01142,
+      "raw": 428,
+      "raw_pct": 0.131,
+      "real": 145,
+      "real_pct": 0.094
+    },
+    {
+      "id": "krookodile",
+      "name": "Krookodile",
+      "rank": 197,
+      "usage_pct": 0.01098,
+      "raw": 527,
+      "raw_pct": 0.161,
+      "real": 268,
+      "real_pct": 0.173
+    },
+    {
+      "id": "slowbro",
+      "name": "Slowbro",
+      "rank": 198,
+      "usage_pct": 0.01091,
+      "raw": 133,
+      "raw_pct": 0.041,
+      "real": 71,
+      "real_pct": 0.046
+    },
+    {
+      "id": "spiritomb",
+      "name": "Spiritomb",
+      "rank": 199,
+      "usage_pct": 0.01035,
+      "raw": 427,
+      "raw_pct": 0.13,
+      "real": 178,
+      "real_pct": 0.115
+    },
+    {
+      "id": "alakazam",
+      "name": "Alakazam",
+      "rank": 200,
+      "usage_pct": 0.01031,
+      "raw": 415,
+      "raw_pct": 0.127,
+      "real": 165,
+      "real_pct": 0.107
+    },
+    {
+      "id": "inteleon",
+      "name": "Inteleon",
+      "rank": 201,
+      "usage_pct": 0.00994,
+      "raw": 584,
+      "raw_pct": 0.178,
+      "real": 274,
+      "real_pct": 0.177
+    },
+    {
+      "id": "steelixmega",
+      "name": "Steelix-Mega",
+      "rank": 202,
+      "usage_pct": 0.00991,
+      "raw": 501,
+      "raw_pct": 0.153,
+      "real": 243,
+      "real_pct": 0.157
+    },
+    {
+      "id": "mrmime",
+      "name": "Mr. Mime",
+      "rank": 203,
+      "usage_pct": 0.0099,
+      "raw": 221,
+      "raw_pct": 0.067,
+      "real": 87,
+      "real_pct": 0.056
+    },
+    {
+      "id": "avalugghisui",
+      "name": "Avalugg-Hisui",
+      "rank": 204,
+      "usage_pct": 0.00986,
+      "raw": 87,
+      "raw_pct": 0.027,
+      "real": 36,
+      "real_pct": 0.023
+    },
+    {
+      "id": "golurkmega",
+      "name": "Golurk-Mega",
+      "rank": 205,
+      "usage_pct": 0.00894,
+      "raw": 553,
+      "raw_pct": 0.169,
+      "real": 258,
+      "real_pct": 0.167
+    },
+    {
+      "id": "metagross",
+      "name": "Metagross",
+      "rank": 206,
+      "usage_pct": 0.00859,
+      "raw": 370,
+      "raw_pct": 0.113,
+      "real": 175,
+      "real_pct": 0.113
+    },
+    {
+      "id": "gengar",
+      "name": "Gengar",
+      "rank": 207,
+      "usage_pct": 0.00842,
+      "raw": 276,
+      "raw_pct": 0.084,
+      "real": 125,
+      "real_pct": 0.081
+    },
+    {
+      "id": "roserade",
+      "name": "Roserade",
+      "rank": 208,
+      "usage_pct": 0.00793,
+      "raw": 113,
+      "raw_pct": 0.034,
+      "real": 45,
+      "real_pct": 0.029
+    },
+    {
+      "id": "cinderace",
+      "name": "Cinderace",
+      "rank": 209,
+      "usage_pct": 0.00781,
+      "raw": 552,
+      "raw_pct": 0.168,
+      "real": 323,
+      "real_pct": 0.209
+    },
+    {
+      "id": "excadrillmega",
+      "name": "Excadrill-Mega",
+      "rank": 210,
+      "usage_pct": 0.00765,
+      "raw": 456,
+      "raw_pct": 0.139,
+      "real": 213,
+      "real_pct": 0.138
+    },
+    {
+      "id": "meowstic",
+      "name": "Meowstic",
+      "rank": 211,
+      "usage_pct": 0.00735,
+      "raw": 525,
+      "raw_pct": 0.16,
+      "real": 207,
+      "real_pct": 0.134
+    },
+    {
+      "id": "leafeon",
+      "name": "Leafeon",
+      "rank": 212,
+      "usage_pct": 0.00732,
+      "raw": 199,
+      "raw_pct": 0.061,
+      "real": 66,
+      "real_pct": 0.043
+    },
+    {
+      "id": "vaporeon",
+      "name": "Vaporeon",
+      "rank": 213,
+      "usage_pct": 0.00724,
+      "raw": 282,
+      "raw_pct": 0.086,
+      "real": 125,
+      "real_pct": 0.081
+    },
+    {
+      "id": "chimechomega",
+      "name": "Chimecho-Mega",
+      "rank": 214,
+      "usage_pct": 0.00713,
+      "raw": 203,
+      "raw_pct": 0.062,
+      "real": 77,
+      "real_pct": 0.05
+    },
+    {
+      "id": "slowking",
+      "name": "Slowking",
+      "rank": 215,
+      "usage_pct": 0.00678,
+      "raw": 243,
+      "raw_pct": 0.074,
+      "real": 103,
+      "real_pct": 0.067
+    },
+    {
+      "id": "serperior",
+      "name": "Serperior",
+      "rank": 216,
+      "usage_pct": 0.0066,
+      "raw": 440,
+      "raw_pct": 0.134,
+      "real": 180,
+      "real_pct": 0.117
+    },
+    {
+      "id": "noivern",
+      "name": "Noivern",
+      "rank": 217,
+      "usage_pct": 0.00643,
+      "raw": 421,
+      "raw_pct": 0.128,
+      "real": 172,
+      "real_pct": 0.111
+    },
+    {
+      "id": "chesnaught",
+      "name": "Chesnaught",
+      "rank": 218,
+      "usage_pct": 0.0064,
+      "raw": 120,
+      "raw_pct": 0.037,
+      "real": 46,
+      "real_pct": 0.03
+    },
+    {
+      "id": "pinsirmega",
+      "name": "Pinsir-Mega",
+      "rank": 219,
+      "usage_pct": 0.00631,
+      "raw": 179,
+      "raw_pct": 0.055,
+      "real": 64,
+      "real_pct": 0.041
+    },
+    {
+      "id": "gardevoir",
+      "name": "Gardevoir",
+      "rank": 220,
+      "usage_pct": 0.00594,
+      "raw": 222,
+      "raw_pct": 0.068,
+      "real": 103,
+      "real_pct": 0.067
+    },
+    {
+      "id": "persianalola",
+      "name": "Persian-Alola",
+      "rank": 221,
+      "usage_pct": 0.00584,
+      "raw": 161,
+      "raw_pct": 0.049,
+      "real": 78,
+      "real_pct": 0.05
+    },
+    {
+      "id": "aurorus",
+      "name": "Aurorus",
+      "rank": 222,
+      "usage_pct": 0.00582,
+      "raw": 185,
+      "raw_pct": 0.056,
+      "real": 89,
+      "real_pct": 0.058
+    },
+    {
+      "id": "falinks",
+      "name": "Falinks",
+      "rank": 223,
+      "usage_pct": 0.0057,
+      "raw": 43,
+      "raw_pct": 0.013,
+      "real": 18,
+      "real_pct": 0.012
+    },
+    {
+      "id": "rampardos",
+      "name": "Rampardos",
+      "rank": 224,
+      "usage_pct": 0.00533,
+      "raw": 119,
+      "raw_pct": 0.036,
+      "real": 60,
+      "real_pct": 0.039
+    },
+    {
+      "id": "gourgeistlarge",
+      "name": "Gourgeist-Large",
+      "rank": 225,
+      "usage_pct": 0.00526,
+      "raw": 19,
+      "raw_pct": 0.006,
+      "real": 3,
+      "real_pct": 0.002
+    },
+    {
+      "id": "mrrime",
+      "name": "Mr. Rime",
+      "rank": 226,
+      "usage_pct": 0.00518,
+      "raw": 219,
+      "raw_pct": 0.067,
+      "real": 97,
+      "real_pct": 0.063
+    },
+    {
+      "id": "arboliva",
+      "name": "Arboliva",
+      "rank": 227,
+      "usage_pct": 0.00508,
+      "raw": 362,
+      "raw_pct": 0.11,
+      "real": 162,
+      "real_pct": 0.105
+    },
+    {
+      "id": "garganacl",
+      "name": "Garganacl",
+      "rank": 228,
+      "usage_pct": 0.00503,
+      "raw": 250,
+      "raw_pct": 0.076,
+      "real": 78,
+      "real_pct": 0.05
+    },
+    {
+      "id": "bellibolt",
+      "name": "Bellibolt",
+      "rank": 229,
+      "usage_pct": 0.00502,
+      "raw": 346,
+      "raw_pct": 0.106,
+      "real": 175,
+      "real_pct": 0.113
+    },
+    {
+      "id": "feraligatrmega",
+      "name": "Feraligatr-Mega",
+      "rank": 230,
+      "usage_pct": 0.00479,
+      "raw": 427,
+      "raw_pct": 0.13,
+      "real": 179,
+      "real_pct": 0.116
+    },
+    {
+      "id": "emboarmega",
+      "name": "Emboar-Mega",
+      "rank": 231,
+      "usage_pct": 0.00457,
+      "raw": 206,
+      "raw_pct": 0.063,
+      "real": 71,
+      "real_pct": 0.046
+    },
+    {
+      "id": "blastoise",
+      "name": "Blastoise",
+      "rank": 232,
+      "usage_pct": 0.00449,
+      "raw": 250,
+      "raw_pct": 0.076,
+      "real": 128,
+      "real_pct": 0.083
+    },
+    {
+      "id": "liepard",
+      "name": "Liepard",
+      "rank": 233,
+      "usage_pct": 0.00434,
+      "raw": 156,
+      "raw_pct": 0.048,
+      "real": 68,
+      "real_pct": 0.044
+    },
+    {
+      "id": "beartic",
+      "name": "Beartic",
+      "rank": 234,
+      "usage_pct": 0.00425,
+      "raw": 210,
+      "raw_pct": 0.064,
+      "real": 106,
+      "real_pct": 0.069
+    },
+    {
+      "id": "aggron",
+      "name": "Aggron",
+      "rank": 235,
+      "usage_pct": 0.00372,
+      "raw": 42,
+      "raw_pct": 0.013,
+      "real": 21,
+      "real_pct": 0.014
+    },
+    {
+      "id": "lucariomega",
+      "name": "Lucario-Mega",
+      "rank": 236,
+      "usage_pct": 0.00362,
+      "raw": 384,
+      "raw_pct": 0.117,
+      "real": 153,
+      "real_pct": 0.099
+    },
+    {
+      "id": "typhlosion",
+      "name": "Typhlosion",
+      "rank": 237,
+      "usage_pct": 0.00353,
+      "raw": 123,
+      "raw_pct": 0.038,
+      "real": 47,
+      "real_pct": 0.03
+    },
+    {
+      "id": "sharpedomega",
+      "name": "Sharpedo-Mega",
+      "rank": 238,
+      "usage_pct": 0.00348,
+      "raw": 185,
+      "raw_pct": 0.056,
+      "real": 74,
+      "real_pct": 0.048
+    },
+    {
+      "id": "slowbrogalar",
+      "name": "Slowbro-Galar",
+      "rank": 239,
+      "usage_pct": 0.00319,
+      "raw": 122,
+      "raw_pct": 0.037,
+      "real": 60,
+      "real_pct": 0.039
+    },
+    {
+      "id": "sharpedo",
+      "name": "Sharpedo",
+      "rank": 240,
+      "usage_pct": 0.00317,
+      "raw": 62,
+      "raw_pct": 0.019,
+      "real": 24,
+      "real_pct": 0.016
+    },
+    {
+      "id": "sableyemega",
+      "name": "Sableye-Mega",
+      "rank": 241,
+      "usage_pct": 0.00316,
+      "raw": 163,
+      "raw_pct": 0.05,
+      "real": 58,
+      "real_pct": 0.038
+    },
+    {
+      "id": "squawkabilly",
+      "name": "Squawkabilly",
+      "rank": 242,
+      "usage_pct": 0.00307,
+      "raw": 321,
+      "raw_pct": 0.098,
+      "real": 129,
+      "real_pct": 0.084
+    },
+    {
+      "id": "banettemega",
+      "name": "Banette-Mega",
+      "rank": 243,
+      "usage_pct": 0.00301,
+      "raw": 243,
+      "raw_pct": 0.074,
+      "real": 102,
+      "real_pct": 0.066
+    },
+    {
+      "id": "lucario",
+      "name": "Lucario",
+      "rank": 244,
+      "usage_pct": 0.00298,
+      "raw": 143,
+      "raw_pct": 0.044,
+      "real": 63,
+      "real_pct": 0.041
+    },
+    {
+      "id": "stunfiskgalar",
+      "name": "Stunfisk-Galar",
+      "rank": 245,
+      "usage_pct": 0.00277,
+      "raw": 17,
+      "raw_pct": 0.005,
+      "real": 8,
+      "real_pct": 0.005
+    },
+    {
+      "id": "diggersby",
+      "name": "Diggersby",
+      "rank": 246,
+      "usage_pct": 0.00275,
+      "raw": 70,
+      "raw_pct": 0.021,
+      "real": 35,
+      "real_pct": 0.023
+    },
+    {
+      "id": "salazzle",
+      "name": "Salazzle",
+      "rank": 247,
+      "usage_pct": 0.00275,
+      "raw": 216,
+      "raw_pct": 0.066,
+      "real": 84,
+      "real_pct": 0.054
+    },
+    {
+      "id": "flareon",
+      "name": "Flareon",
+      "rank": 248,
+      "usage_pct": 0.0026,
+      "raw": 92,
+      "raw_pct": 0.028,
+      "real": 37,
+      "real_pct": 0.024
+    },
+    {
+      "id": "froslass",
+      "name": "Froslass",
+      "rank": 249,
+      "usage_pct": 0.00258,
+      "raw": 41,
+      "raw_pct": 0.013,
+      "real": 17,
+      "real_pct": 0.011
+    },
+    {
+      "id": "delphox",
+      "name": "Delphox",
+      "rank": 250,
+      "usage_pct": 0.00256,
+      "raw": 74,
+      "raw_pct": 0.023,
+      "real": 37,
+      "real_pct": 0.024
+    },
+    {
+      "id": "jolteon",
+      "name": "Jolteon",
+      "rank": 251,
+      "usage_pct": 0.00244,
+      "raw": 324,
+      "raw_pct": 0.099,
+      "real": 151,
+      "real_pct": 0.098
+    },
+    {
+      "id": "cofagrigus",
+      "name": "Cofagrigus",
+      "rank": 252,
+      "usage_pct": 0.00238,
+      "raw": 295,
+      "raw_pct": 0.09,
+      "real": 114,
+      "real_pct": 0.074
+    },
+    {
+      "id": "aromatisse",
+      "name": "Aromatisse",
+      "rank": 253,
+      "usage_pct": 0.0023,
+      "raw": 110,
+      "raw_pct": 0.034,
+      "real": 38,
+      "real_pct": 0.025
+    },
+    {
+      "id": "emolga",
+      "name": "Emolga",
+      "rank": 254,
+      "usage_pct": 0.0023,
+      "raw": 72,
+      "raw_pct": 0.022,
+      "real": 31,
+      "real_pct": 0.02
+    },
+    {
+      "id": "feraligatr",
+      "name": "Feraligatr",
+      "rank": 255,
+      "usage_pct": 0.00217,
+      "raw": 86,
+      "raw_pct": 0.026,
+      "real": 38,
+      "real_pct": 0.025
+    },
+    {
+      "id": "watchog",
+      "name": "Watchog",
+      "rank": 256,
+      "usage_pct": 0.00212,
+      "raw": 13,
+      "raw_pct": 0.004,
+      "real": 2,
+      "real_pct": 0.001
+    },
+    {
+      "id": "scolipede",
+      "name": "Scolipede",
+      "rank": 257,
+      "usage_pct": 0.00211,
+      "raw": 134,
+      "raw_pct": 0.041,
+      "real": 58,
+      "real_pct": 0.038
+    },
+    {
+      "id": "abomasnow",
+      "name": "Abomasnow",
+      "rank": 258,
+      "usage_pct": 0.00207,
+      "raw": 152,
+      "raw_pct": 0.046,
+      "real": 69,
+      "real_pct": 0.045
+    },
+    {
+      "id": "quaquaval",
+      "name": "Quaquaval",
+      "rank": 259,
+      "usage_pct": 0.00207,
+      "raw": 205,
+      "raw_pct": 0.063,
+      "real": 97,
+      "real_pct": 0.063
+    },
+    {
+      "id": "barbaracle",
+      "name": "Barbaracle",
+      "rank": 260,
+      "usage_pct": 0.00204,
+      "raw": 17,
+      "raw_pct": 0.005,
+      "real": 6,
+      "real_pct": 0.004
+    },
+    {
+      "id": "torterra",
+      "name": "Torterra",
+      "rank": 261,
+      "usage_pct": 0.00199,
+      "raw": 149,
+      "raw_pct": 0.045,
+      "real": 61,
+      "real_pct": 0.039
+    },
+    {
+      "id": "infernape",
+      "name": "Infernape",
+      "rank": 262,
+      "usage_pct": 0.00181,
+      "raw": 214,
+      "raw_pct": 0.065,
+      "real": 101,
+      "real_pct": 0.065
+    },
+    {
+      "id": "taurospaldeacombat",
+      "name": "Tauros-Paldea-Combat",
+      "rank": 263,
+      "usage_pct": 0.00168,
+      "raw": 28,
+      "raw_pct": 0.009,
+      "real": 12,
+      "real_pct": 0.008
+    },
+    {
+      "id": "musharna",
+      "name": "Musharna",
+      "rank": 264,
+      "usage_pct": 0.00161,
+      "raw": 124,
+      "raw_pct": 0.038,
+      "real": 30,
+      "real_pct": 0.019
+    },
+    {
+      "id": "zoroark",
+      "name": "Zoroark",
+      "rank": 265,
+      "usage_pct": 0.00144,
+      "raw": 115,
+      "raw_pct": 0.035,
+      "real": 41,
+      "real_pct": 0.027
+    },
+    {
+      "id": "steelix",
+      "name": "Steelix",
+      "rank": 266,
+      "usage_pct": 0.00142,
+      "raw": 78,
+      "raw_pct": 0.024,
+      "real": 33,
+      "real_pct": 0.021
+    },
+    {
+      "id": "machamp",
+      "name": "Machamp",
+      "rank": 267,
+      "usage_pct": 0.00124,
+      "raw": 113,
+      "raw_pct": 0.034,
+      "real": 52,
+      "real_pct": 0.034
+    },
+    {
+      "id": "victreebel",
+      "name": "Victreebel",
+      "rank": 268,
+      "usage_pct": 0.00123,
+      "raw": 47,
+      "raw_pct": 0.014,
+      "real": 28,
+      "real_pct": 0.018
+    },
+    {
+      "id": "toxicroak",
+      "name": "Toxicroak",
+      "rank": 269,
+      "usage_pct": 0.0012,
+      "raw": 211,
+      "raw_pct": 0.064,
+      "real": 103,
+      "real_pct": 0.067
+    },
+    {
+      "id": "crabominable",
+      "name": "Crabominable",
+      "rank": 270,
+      "usage_pct": 0.00118,
+      "raw": 24,
+      "raw_pct": 0.007,
+      "real": 12,
+      "real_pct": 0.008
+    },
+    {
+      "id": "stunfisk",
+      "name": "Stunfisk",
+      "rank": 271,
+      "usage_pct": 0.00117,
+      "raw": 38,
+      "raw_pct": 0.012,
+      "real": 16,
+      "real_pct": 0.01
+    },
+    {
+      "id": "houndoom",
+      "name": "Houndoom",
+      "rank": 272,
+      "usage_pct": 0.0011,
+      "raw": 31,
+      "raw_pct": 0.009,
+      "real": 12,
+      "real_pct": 0.008
+    },
+    {
+      "id": "slurpuff",
+      "name": "Slurpuff",
+      "rank": 273,
+      "usage_pct": 0.00107,
+      "raw": 48,
+      "raw_pct": 0.015,
+      "real": 18,
+      "real_pct": 0.012
+    },
+    {
+      "id": "polteageist",
+      "name": "Polteageist",
+      "rank": 274,
+      "usage_pct": 0.00107,
+      "raw": 81,
+      "raw_pct": 0.025,
+      "real": 33,
+      "real_pct": 0.021
+    },
+    {
+      "id": "castform",
+      "name": "Castform",
+      "rank": 275,
+      "usage_pct": 0.00104,
+      "raw": 48,
+      "raw_pct": 0.015,
+      "real": 17,
+      "real_pct": 0.011
+    },
+    {
+      "id": "sandaconda",
+      "name": "Sandaconda",
+      "rank": 276,
+      "usage_pct": 0.001,
+      "raw": 105,
+      "raw_pct": 0.032,
+      "real": 45,
+      "real_pct": 0.029
+    },
+    {
+      "id": "gourgeistsmall",
+      "name": "Gourgeist-Small",
+      "rank": 277,
+      "usage_pct": 0.001,
+      "raw": 17,
+      "raw_pct": 0.005,
+      "real": 8,
+      "real_pct": 0.005
+    },
+    {
+      "id": "dedenne",
+      "name": "Dedenne",
+      "rank": 278,
+      "usage_pct": 0.001,
+      "raw": 217,
+      "raw_pct": 0.066,
+      "real": 108,
+      "real_pct": 0.07
+    },
+    {
+      "id": "sceptile",
+      "name": "Sceptile",
+      "rank": 279,
+      "usage_pct": 0.00099,
+      "raw": 95,
+      "raw_pct": 0.029,
+      "real": 45,
+      "real_pct": 0.029
+    },
+    {
+      "id": "audinomega",
+      "name": "Audino-Mega",
+      "rank": 280,
+      "usage_pct": 0.00092,
+      "raw": 210,
+      "raw_pct": 0.064,
+      "real": 101,
+      "real_pct": 0.065
+    },
+    {
+      "id": "glaliemega",
+      "name": "Glalie-Mega",
+      "rank": 281,
+      "usage_pct": 0.00085,
+      "raw": 151,
+      "raw_pct": 0.046,
+      "real": 81,
+      "real_pct": 0.052
+    },
+    {
+      "id": "golisopod",
+      "name": "Golisopod",
+      "rank": 282,
+      "usage_pct": 0.00083,
+      "raw": 138,
+      "raw_pct": 0.042,
+      "real": 73,
+      "real_pct": 0.047
+    },
+    {
+      "id": "mabosstiff",
+      "name": "Mabosstiff",
+      "rank": 283,
+      "usage_pct": 0.00077,
+      "raw": 43,
+      "raw_pct": 0.013,
+      "real": 11,
+      "real_pct": 0.007
+    },
+    {
+      "id": "lycanrocmidnight",
+      "name": "Lycanroc-Midnight",
+      "rank": 284,
+      "usage_pct": 0.00071,
+      "raw": 59,
+      "raw_pct": 0.018,
+      "real": 19,
+      "real_pct": 0.012
+    },
+    {
+      "id": "gourgeistsuper",
+      "name": "Gourgeist-Super",
+      "rank": 285,
+      "usage_pct": 0.0007,
+      "raw": 88,
+      "raw_pct": 0.027,
+      "real": 28,
+      "real_pct": 0.018
+    },
+    {
+      "id": "reuniclus",
+      "name": "Reuniclus",
+      "rank": 286,
+      "usage_pct": 0.00064,
+      "raw": 245,
+      "raw_pct": 0.075,
+      "real": 126,
+      "real_pct": 0.082
+    },
+    {
+      "id": "swalot",
+      "name": "Swalot",
+      "rank": 287,
+      "usage_pct": 0.00053,
+      "raw": 43,
+      "raw_pct": 0.013,
+      "real": 18,
+      "real_pct": 0.012
+    },
+    {
+      "id": "florges",
+      "name": "Florges",
+      "rank": 288,
+      "usage_pct": 0.00052,
+      "raw": 94,
+      "raw_pct": 0.029,
+      "real": 36,
+      "real_pct": 0.023
+    },
+    {
+      "id": "meganium",
+      "name": "Meganium",
+      "rank": 289,
+      "usage_pct": 0.00051,
+      "raw": 15,
+      "raw_pct": 0.005,
+      "real": 3,
+      "real_pct": 0.002
+    },
+    {
+      "id": "skarmory",
+      "name": "Skarmory",
+      "rank": 290,
+      "usage_pct": 0.00049,
+      "raw": 65,
+      "raw_pct": 0.02,
+      "real": 16,
+      "real_pct": 0.01
+    },
+    {
+      "id": "clawitzer",
+      "name": "Clawitzer",
+      "rank": 291,
+      "usage_pct": 0.00048,
+      "raw": 252,
+      "raw_pct": 0.077,
+      "real": 151,
+      "real_pct": 0.098
+    },
+    {
+      "id": "charizard",
+      "name": "Charizard",
+      "rank": 292,
+      "usage_pct": 0.00048,
+      "raw": 44,
+      "raw_pct": 0.013,
+      "real": 14,
+      "real_pct": 0.009
+    },
+    {
+      "id": "farfetchd",
+      "name": "Farfetch'd",
+      "rank": 293,
+      "usage_pct": 0.00044,
+      "raw": 62,
+      "raw_pct": 0.019,
+      "real": 35,
+      "real_pct": 0.023
+    },
+    {
+      "id": "rotomfrost",
+      "name": "Rotom-Frost",
+      "rank": 294,
+      "usage_pct": 0.00043,
+      "raw": 93,
+      "raw_pct": 0.028,
+      "real": 44,
+      "real_pct": 0.028
+    },
+    {
+      "id": "ariados",
+      "name": "Ariados",
+      "rank": 295,
+      "usage_pct": 0.00042,
+      "raw": 96,
+      "raw_pct": 0.029,
+      "real": 36,
+      "real_pct": 0.023
+    },
+    {
+      "id": "rotom",
+      "name": "Rotom",
+      "rank": 296,
+      "usage_pct": 0.0004,
+      "raw": 153,
+      "raw_pct": 0.047,
+      "real": 57,
+      "real_pct": 0.037
+    },
+    {
+      "id": "appletun",
+      "name": "Appletun",
+      "rank": 297,
+      "usage_pct": 0.00036,
+      "raw": 74,
+      "raw_pct": 0.023,
+      "real": 20,
+      "real_pct": 0.013
+    },
+    {
+      "id": "camerupt",
+      "name": "Camerupt",
+      "rank": 298,
+      "usage_pct": 0.00033,
+      "raw": 77,
+      "raw_pct": 0.023,
+      "real": 28,
+      "real_pct": 0.018
+    },
+    {
+      "id": "starmie",
+      "name": "Starmie",
+      "rank": 299,
+      "usage_pct": 0.00031,
+      "raw": 41,
+      "raw_pct": 0.013,
+      "real": 12,
+      "real_pct": 0.008
+    },
+    {
+      "id": "emboar",
+      "name": "Emboar",
+      "rank": 300,
+      "usage_pct": 0.00028,
+      "raw": 15,
+      "raw_pct": 0.005,
+      "real": 7,
+      "real_pct": 0.005
+    },
+    {
+      "id": "medicham",
+      "name": "Medicham",
+      "rank": 301,
+      "usage_pct": 0.00027,
+      "raw": 111,
+      "raw_pct": 0.034,
+      "real": 49,
+      "real_pct": 0.032
+    },
+    {
+      "id": "glalie",
+      "name": "Glalie",
+      "rank": 302,
+      "usage_pct": 0.00023,
+      "raw": 15,
+      "raw_pct": 0.005,
+      "real": 4,
+      "real_pct": 0.003
+    },
+    {
+      "id": "simipour",
+      "name": "Simipour",
+      "rank": 303,
+      "usage_pct": 0.00021,
+      "raw": 20,
+      "raw_pct": 0.006,
+      "real": 10,
+      "real_pct": 0.006
+    },
+    {
+      "id": "gogoat",
+      "name": "Gogoat",
+      "rank": 304,
+      "usage_pct": 0.00021,
+      "raw": 38,
+      "raw_pct": 0.012,
+      "real": 15,
+      "real_pct": 0.01
+    },
+    {
+      "id": "toucannon",
+      "name": "Toucannon",
+      "rank": 305,
+      "usage_pct": 0.00017,
+      "raw": 160,
+      "raw_pct": 0.049,
+      "real": 58,
+      "real_pct": 0.038
+    },
+    {
+      "id": "tyrantrum",
+      "name": "Tyrantrum",
+      "rank": 306,
+      "usage_pct": 0.00014,
+      "raw": 81,
+      "raw_pct": 0.025,
+      "real": 28,
+      "real_pct": 0.018
+    },
+    {
+      "id": "meowsticmmega",
+      "name": "Meowstic-M-Mega",
+      "rank": 307,
+      "usage_pct": 0.00013,
+      "raw": 116,
+      "raw_pct": 0.035,
+      "real": 68,
+      "real_pct": 0.044
+    },
+    {
+      "id": "passimian",
+      "name": "Passimian",
+      "rank": 308,
+      "usage_pct": 0.00012,
+      "raw": 25,
+      "raw_pct": 0.008,
+      "real": 10,
+      "real_pct": 0.006
+    },
+    {
+      "id": "scovillain",
+      "name": "Scovillain",
+      "rank": 309,
+      "usage_pct": 0.00011,
+      "raw": 62,
+      "raw_pct": 0.019,
+      "real": 26,
+      "real_pct": 0.017
+    },
+    {
+      "id": "manectric",
+      "name": "Manectric",
+      "rank": 310,
+      "usage_pct": 9e-05,
+      "raw": 37,
+      "raw_pct": 0.011,
+      "real": 12,
+      "real_pct": 0.008
+    },
+    {
+      "id": "eelektross",
+      "name": "Eelektross",
+      "rank": 311,
+      "usage_pct": 9e-05,
+      "raw": 42,
+      "raw_pct": 0.013,
+      "real": 20,
+      "real_pct": 0.013
+    },
+    {
+      "id": "thievul",
+      "name": "Thievul",
+      "rank": 312,
+      "usage_pct": 6e-05,
+      "raw": 40,
+      "raw_pct": 0.012,
+      "real": 16,
+      "real_pct": 0.01
+    },
+    {
+      "id": "mawile",
+      "name": "Mawile",
+      "rank": 313,
+      "usage_pct": 6e-05,
+      "raw": 24,
+      "raw_pct": 0.007,
+      "real": 7,
+      "real_pct": 0.005
+    },
+    {
+      "id": "simisear",
+      "name": "Simisear",
+      "rank": 314,
+      "usage_pct": 5e-05,
+      "raw": 25,
+      "raw_pct": 0.008,
+      "real": 10,
+      "real_pct": 0.006
+    },
+    {
+      "id": "absolmega",
+      "name": "Absol-Mega",
+      "rank": 315,
+      "usage_pct": 5e-05,
+      "raw": 36,
+      "raw_pct": 0.011,
+      "real": 9,
+      "real_pct": 0.006
+    },
+    {
+      "id": "ampharos",
+      "name": "Ampharos",
+      "rank": 316,
+      "usage_pct": 4e-05,
+      "raw": 23,
+      "raw_pct": 0.007,
+      "real": 7,
+      "real_pct": 0.005
+    },
+    {
+      "id": "pidgeot",
+      "name": "Pidgeot",
+      "rank": 317,
+      "usage_pct": 4e-05,
+      "raw": 17,
+      "raw_pct": 0.005,
+      "real": 4,
+      "real_pct": 0.003
+    },
+    {
+      "id": "pinsir",
+      "name": "Pinsir",
+      "rank": 318,
+      "usage_pct": 3e-05,
+      "raw": 9,
+      "raw_pct": 0.003,
+      "real": 3,
+      "real_pct": 0.002
+    },
+    {
+      "id": "lopunny",
+      "name": "Lopunny",
+      "rank": 319,
+      "usage_pct": 3e-05,
+      "raw": 21,
+      "raw_pct": 0.006,
+      "real": 7,
+      "real_pct": 0.005
+    },
+    {
+      "id": "arbok",
+      "name": "Arbok",
+      "rank": 320,
+      "usage_pct": 2e-05,
+      "raw": 23,
+      "raw_pct": 0.007,
+      "real": 12,
+      "real_pct": 0.008
+    },
+    {
+      "id": "forretress",
+      "name": "Forretress",
+      "rank": 321,
+      "usage_pct": 2e-05,
+      "raw": 43,
+      "raw_pct": 0.013,
+      "real": 16,
+      "real_pct": 0.01
+    },
+    {
+      "id": "morpeko",
+      "name": "Morpeko",
+      "rank": 322,
+      "usage_pct": 2e-05,
+      "raw": 66,
+      "raw_pct": 0.02,
+      "real": 24,
+      "real_pct": 0.016
+    },
+    {
+      "id": "furfrou",
+      "name": "Furfrou",
+      "rank": 323,
+      "usage_pct": 2e-05,
+      "raw": 29,
+      "raw_pct": 0.009,
+      "real": 13,
+      "real_pct": 0.008
+    },
+    {
+      "id": "persian",
+      "name": "Persian",
+      "rank": 324,
+      "usage_pct": 2e-05,
+      "raw": 15,
+      "raw_pct": 0.005,
+      "real": 5,
+      "real_pct": 0.003
+    },
+    {
+      "id": "bastiodon",
+      "name": "Bastiodon",
+      "rank": 325,
+      "usage_pct": 2e-05,
+      "raw": 31,
+      "raw_pct": 0.009,
+      "real": 9,
+      "real_pct": 0.006
+    },
+    {
+      "id": "qwilfish",
+      "name": "Qwilfish",
+      "rank": 326,
+      "usage_pct": 2e-05,
+      "raw": 27,
+      "raw_pct": 0.008,
+      "real": 10,
+      "real_pct": 0.006
+    },
+    {
+      "id": "decidueye",
+      "name": "Decidueye",
+      "rank": 327,
+      "usage_pct": 1e-05,
+      "raw": 32,
+      "raw_pct": 0.01,
+      "real": 9,
+      "real_pct": 0.006
+    },
+    {
+      "id": "gourgeist",
+      "name": "Gourgeist",
+      "rank": 328,
+      "usage_pct": 1e-05,
+      "raw": 41,
+      "raw_pct": 0.013,
+      "real": 6,
+      "real_pct": 0.004
+    },
+    {
+      "id": "dragalge",
+      "name": "Dragalge",
+      "rank": 329,
+      "usage_pct": 1e-05,
+      "raw": 76,
+      "raw_pct": 0.023,
+      "real": 32,
+      "real_pct": 0.021
+    },
+    {
+      "id": "samurott",
+      "name": "Samurott",
+      "rank": 330,
+      "usage_pct": 1e-05,
+      "raw": 9,
+      "raw_pct": 0.003,
+      "real": 5,
+      "real_pct": 0.003
+    },
+    {
+      "id": "tauros",
+      "name": "Tauros",
+      "rank": 331,
+      "usage_pct": 1e-05,
+      "raw": 13,
+      "raw_pct": 0.004,
+      "real": 7,
+      "real_pct": 0.005
+    },
+    {
+      "id": "heracross",
+      "name": "Heracross",
+      "rank": 332,
+      "usage_pct": 1e-05,
+      "raw": 41,
+      "raw_pct": 0.013,
+      "real": 24,
+      "real_pct": 0.016
+    },
+    {
+      "id": "avalugg",
+      "name": "Avalugg",
+      "rank": 333,
+      "usage_pct": 1e-05,
+      "raw": 45,
+      "raw_pct": 0.014,
+      "real": 15,
+      "real_pct": 0.01
+    },
+    {
+      "id": "rotomfan",
+      "name": "Rotom-Fan",
+      "rank": 334,
+      "usage_pct": 0.0,
+      "raw": 15,
+      "raw_pct": 0.005,
+      "real": 6,
+      "real_pct": 0.004
+    },
+    {
+      "id": "chimecho",
+      "name": "Chimecho",
+      "rank": 335,
+      "usage_pct": 0.0,
+      "raw": 12,
+      "raw_pct": 0.004,
+      "real": 3,
+      "real_pct": 0.002
+    },
+    {
+      "id": "beedrill",
+      "name": "Beedrill",
+      "rank": 336,
+      "usage_pct": 0.0,
+      "raw": 4,
+      "raw_pct": 0.001,
+      "real": 2,
+      "real_pct": 0.001
+    },
+    {
+      "id": "absol",
+      "name": "Absol",
+      "rank": 337,
+      "usage_pct": 0.0,
+      "raw": 25,
+      "raw_pct": 0.008,
+      "real": 8,
+      "real_pct": 0.005
+    },
+    {
+      "id": "simisage",
+      "name": "Simisage",
+      "rank": 338,
+      "usage_pct": 0.0,
+      "raw": 10,
+      "raw_pct": 0.003,
+      "real": 4,
+      "real_pct": 0.003
+    },
+    {
+      "id": "banette",
+      "name": "Banette",
+      "rank": 339,
+      "usage_pct": 0.0,
+      "raw": 4,
+      "raw_pct": 0.001,
+      "real": 1,
+      "real_pct": 0.001
+    },
+    {
+      "id": "pyroar",
+      "name": "Pyroar",
+      "rank": 340,
+      "usage_pct": 0.0,
+      "raw": 1,
+      "raw_pct": 0.0,
+      "real": 0,
+      "real_pct": 0.0
+    },
+    {
+      "id": "garbodor",
+      "name": "Garbodor",
+      "rank": 341,
+      "usage_pct": 0.0,
+      "raw": 2,
+      "raw_pct": 0.001,
+      "real": 0,
+      "real_pct": 0.0
+    }
+  ]
+}

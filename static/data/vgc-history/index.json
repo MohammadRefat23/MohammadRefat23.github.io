@@ -66,6 +66,13 @@
       "regulation": "M-C",
       "path": "snapshots/Doubles-Bo3/M-C/2026-10.json",
       "total_battles": 262609
+    },
+    {
+      "month": "2026-11",
+      "format": "Doubles Bo3",
+      "regulation": "M-C",
+      "path": "snapshots/Doubles-Bo3/M-C/2026-11.json",
+      "total_battles": 169838
     }
   ],
   "comparisons": [
@@ -595,6 +602,97 @@
           "pokemon": "Indeedee-F",
           "usage_change_pp": -4.92144,
           "earlier_rank": 12,
+          "later_rank": 20
+        }
+      ]
+    },
+    {
+      "regulation": "M-C",
+      "earlier_month": "2026-10",
+      "later_month": "2026-11",
+      "earlier_battles": 262609,
+      "later_battles": 169838,
+      "shared_roster": 341,
+      "earlier_only": [],
+      "later_only": [],
+      "top_n": 15,
+      "top_n_overlap": 11,
+      "top_n_overlap_pct": 73.33,
+      "top_n_entered": [
+        "Milotic",
+        "Salamence-Mega",
+        "Staraptor-Mega",
+        "Whimsicott"
+      ],
+      "top_n_exited": [
+        "Archaludon",
+        "Garchomp-Mega-Z",
+        "Pelipper",
+        "Volcarona"
+      ],
+      "spearman_rho_shared": 0.9260582454929803,
+      "sum_squared_rank_differences": 488650,
+      "largest_usage_gains": [
+        {
+          "pokemon": "Kingambit",
+          "usage_change_pp": 11.5027,
+          "earlier_rank": 4,
+          "later_rank": 2
+        },
+        {
+          "pokemon": "Salamence-Mega",
+          "usage_change_pp": 11.44577,
+          "earlier_rank": 25,
+          "later_rank": 9
+        },
+        {
+          "pokemon": "Basculegion",
+          "usage_change_pp": 10.5107,
+          "earlier_rank": 6,
+          "later_rank": 5
+        },
+        {
+          "pokemon": "Whimsicott",
+          "usage_change_pp": 8.73964,
+          "earlier_rank": 17,
+          "later_rank": 10
+        },
+        {
+          "pokemon": "Sneasler",
+          "usage_change_pp": 8.51472,
+          "earlier_rank": 3,
+          "later_rank": 1
+        }
+      ],
+      "largest_usage_declines": [
+        {
+          "pokemon": "Garchomp-Mega-Z",
+          "usage_change_pp": -11.2052,
+          "earlier_rank": 11,
+          "later_rank": 32
+        },
+        {
+          "pokemon": "Incineroar",
+          "usage_change_pp": -6.39687,
+          "earlier_rank": 1,
+          "later_rank": 4
+        },
+        {
+          "pokemon": "Archaludon",
+          "usage_change_pp": -6.36319,
+          "earlier_rank": 10,
+          "later_rank": 16
+        },
+        {
+          "pokemon": "Volcarona",
+          "usage_change_pp": -5.73005,
+          "earlier_rank": 14,
+          "later_rank": 22
+        },
+        {
+          "pokemon": "Pelipper",
+          "usage_change_pp": -5.44449,
+          "earlier_rank": 15,
           "later_rank": 20
         }
       ]
