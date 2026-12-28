@@ -33,9 +33,9 @@ Both need force-field parameters that describe the framework. These would be fit
 
 ## My Role
 
-- Scoping a first reproducible simulation target, built around the Zn–Gly–Thr versus Zn–Gly–Ser comparison. This means identifying the input structures, interaction parameters and experimental data that are needed.
-- Meeting weekly with graduate student Z. H. Fahim to review the literature on water-responsive peptide frameworks and MOFs. We separate measured results from model-based explanations, and match each planned calculation to an experiment that could validate it.
+- Scoping a first reproducible simulation target, motivated by the Zn–Gly–Thr versus Zn–Gly–Ser comparison. This means identifying the input structures, interaction parameters and experimental data that are needed.
+- Meeting regularly with graduate student Z. H. Fahim to review the literature on water-responsive peptide frameworks and MOFs. We separate measured results from model-based explanations, and match each planned calculation to an experiment that could validate it.
 
 ## Current Status
 
-The project is in the scoping stage. Simulations have not started, and no results are reported here.
+The first real material to simulate is still being chosen. Early test simulations on simplified systems are being used to check the workflow. No real framework has been simulated yet, and no results are reported here.

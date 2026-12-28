@@ -1,7 +1,7 @@
 ---
 # Leave the homepage title empty to use the site title
 title: ''
-date: 2026-11-15
+date: 2026-12-28
 type: landing
 
 design:

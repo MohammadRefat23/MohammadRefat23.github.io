@@ -1,0 +1,34 @@
+{{- /* Returns every paper, thesis, talk and poster as {kind, year, when, order, page}, newest first
+       within each kind. Built from content/publications, content/events and content/posters.
+       Posters have no date, so their year comes from card_label. */ -}}
+{{- $groups := dict "paper" slice "thesis" slice "talk" slice "poster" slice -}}
+{{- range $section, $default := dict "publications" "paper" "events" "talk" "posters" "poster" -}}
+  {{- range where site.RegularPages "Section" $section -}}
+    {{- $kind := $default -}}
+    {{- if in (.Params.publication_types | default slice) "thesis" -}}{{- $kind = "thesis" -}}{{- end -}}
+    {{- $year := 0 -}}
+    {{- $when := "" -}}
+    {{- $order := 0 -}}
+    {{- if or .Date.IsZero (eq $kind "poster") -}}
+      {{- with findRE `20\d\d` (.Params.card_label | default "") 1 -}}{{- $year = int (index . 0) -}}{{- $when = index . 0 -}}{{- end -}}
+      {{- $order = sub (add (mul $year 10000) 99) (.Weight | default 0) -}}
+    {{- else -}}
+      {{- $year = .Date.Year -}}
+      {{- $when = .Date.Format "Jan 2006" -}}
+      {{- $order = add (mul $year 10000) (add (mul (int .Date.Month) 100) .Date.Day) -}}
+    {{- end -}}
+    {{- if $year -}}
+      {{- $item := dict "kind" $kind "year" $year "when" $when "order" $order "page" . -}}
+      {{- $groups = merge $groups (dict $kind (index $groups $kind | append $item)) -}}
+    {{- else -}}
+      {{- warnf "research-outputs: no year found for %s (add it to card_label)" .Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $items := slice -}}
+{{- range slice "paper" "thesis" "talk" "poster" -}}
+  {{- with index $groups . -}}
+    {{- range sort . "order" "desc" -}}{{- $items = $items | append . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $items -}}

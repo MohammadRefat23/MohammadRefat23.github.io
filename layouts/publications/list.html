@@ -1,0 +1,125 @@
+{{/* Publications page: intro, chart, featured publications, then a searchable list of every output. */}}
+{{ define "main" }}
+{{ $items := partial "functions/research-outputs.html" . }}
+{{ $plural := dict "paper" "Papers" "thesis" "Theses" "talk" "Talks" "poster" "Posters" }}
+{{ $kinds := slice }}
+{{ range slice "paper" "thesis" "talk" "poster" }}
+  {{ if where $items "kind" . }}{{ $kinds = $kinds | append . }}{{ end }}
+{{ end }}
+
+<div class="outputs-page">
+  <article class="prose prose-slate lg:prose-lg dark:prose-invert">
+    <h1 class="lg:text-6xl">{{ .Title }}</h1>
+    {{ .Content }}
+  </article>
+
+  <div class="prose prose-slate dark:prose-invert outputs-chart">
+    {{ .RenderString (dict "display" "block") "{{< research-timeline >}}" }}
+  </div>
+
+  <section>
+    <h2 class="outputs-heading">Selected</h2>
+    <ul class="outputs">
+      {{ range $items }}
+        {{ if and .page.Params.featured (in (slice "paper" "thesis") .kind) }}{{ partial "output-entry.html" . }}{{ end }}
+      {{ end }}
+    </ul>
+  </section>
+
+  <section data-outputs>
+    <h2 class="outputs-heading">All research output</h2>
+
+    <form class="outputs-controls" role="search" hidden>
+      <label for="outputs-search">Search titles, authors and venues</label>
+      <input id="outputs-search" type="search" placeholder="e.g. starspot, Vos, AAS" autocomplete="off">
+      <fieldset>
+        <legend>Show</legend>
+        <label><input type="radio" name="kind" value="" checked> All</label>
+        {{ range $kinds }}
+        <label><input type="radio" name="kind" value="{{ . }}"> <span class="output-tag output-{{ . }}">{{ . | title }}</span>{{ len (where $items "kind" .) }}</label>
+        {{ end }}
+      </fieldset>
+      <fieldset>
+        <legend>Order</legend>
+        <label><input type="radio" name="order" value="type" checked> By type and year</label>
+        <label><input type="radio" name="order" value="newest"> Newest first</label>
+      </fieldset>
+      <p class="outputs-status" aria-live="polite"></p>
+    </form>
+
+    <div data-grouped>
+      {{ range $kind := $kinds }}
+      {{ $group := where $items "kind" $kind }}
+      <section class="outputs-group" data-block>
+        <h3 class="output-{{ $kind }}">{{ index $plural $kind }}</h3>
+        {{ range $year := uniq (apply $group "index" "." "year") }}
+        <div data-block>
+          <h4>{{ $year }}</h4>
+          <ul class="outputs">
+            {{ range where $group "year" $year }}{{ partial "output-entry.html" . }}{{ end }}
+          </ul>
+        </div>
+        {{ end }}
+      </section>
+      {{ end }}
+    </div>
+    <ul class="outputs" data-newest hidden></ul>
+  </section>
+</div>
+
+<script>
+(() => {
+  const root = document.querySelector('[data-outputs]');
+  const form = root.querySelector('form');
+  const search = form.querySelector('input[type="search"]');
+  const status = form.querySelector('.outputs-status');
+  const grouped = root.querySelector('[data-grouped]');
+  const newest = root.querySelector('[data-newest]');
+  // Ignore case and accents, so "munoz" finds "Muñoz".
+  const plain = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  // Lets "AAS" find "American Astronomical Society".
+  const initials = venue => (venue.match(/\b[A-Z]/g) || []).join('');
+  const entries = [...grouped.querySelectorAll('.output')].map(el => ({
+    el,
+    home: el.parentElement,
+    kind: el.dataset.kind,
+    order: Number(el.dataset.order),
+    text: plain([
+      ...[...el.querySelectorAll('.output-title, .output-authors, .output-venue')].map(p => p.textContent),
+      el.dataset.search,
+      initials(el.querySelector('.output-venue em').textContent),
+    ].join(' ')),
+  }));
+  const byDate = [...entries].sort((a, b) => b.order - a.order);
+
+  const update = () => {
+    const words = plain(search.value).split(/\s+/).filter(Boolean);
+    const kind = form.elements.kind.value;
+    const flat = form.elements.order.value === 'newest';
+    if (flat !== !newest.hidden) {
+      if (flat) byDate.forEach(entry => newest.append(entry.el));
+      else entries.forEach(entry => entry.home.append(entry.el));
+      newest.hidden = !flat;
+      grouped.hidden = flat;
+    }
+    let shown = 0;
+    entries.forEach(entry => {
+      const match = (!kind || entry.kind === kind) && words.every(word => entry.text.includes(word));
+      entry.el.hidden = !match;
+      if (match) shown += 1;
+    });
+    grouped.querySelectorAll('[data-block]').forEach(block => {
+      block.hidden = !block.querySelector('.output:not([hidden])');
+    });
+    status.textContent = !words.length && !kind ? ''
+      : shown ? `${shown} of ${entries.length} shown` : 'Nothing matches. Try another word or choose All.';
+  };
+
+  form.hidden = false;
+  form.addEventListener('input', update);
+  form.addEventListener('submit', event => event.preventDefault());
+  update(); // browsers can restore the form's earlier state on Back
+})();
+</script>
+
+{{ end }}

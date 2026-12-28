@@ -1,0 +1,36 @@
+{{- /* Chart of papers, theses, talks and posters per year. Each block links to its page. */ -}}
+{{- $items := partial "functions/research-outputs.html" . -}}
+{{- $years := sort (apply $items "index" "." "year") -}}
+{{- $first := index $years 0 -}}
+{{- $last := index (last 1 $years) 0 -}}
+{{- $max := 0 -}}
+{{- range seq $first $last -}}{{- $max = math.Max $max (len (where $items "year" .)) -}}{{- end -}}
+{{- /* Label every item up to 3, every 2 up to 10, then every 5; the axis ends on a labelled line. */ -}}
+{{- $step := cond (le $max 3) 1 (cond (le $max 10) 2 5) -}}
+{{- $top := int (mul $step (math.Ceil (div (float $max) $step))) -}}
+<figure class="rt" style="--rt-top: {{ $top }}; --rt-step: {{ $step }}">
+  <div class="rt-frame">
+    <div class="rt-axis" aria-hidden="true">
+      {{- range seq $top (sub 0 $step) $step }}<span>{{ . }}</span>{{ end -}}
+    </div>
+    <ol class="rt-plot">
+      {{- range $year := seq $first $last }}
+      <li class="rt-year">
+        <div class="rt-stack">
+          {{- range where $items "year" $year }}
+          {{- $where := .page.Params.event | default .page.Params.publication }}
+          <a href="{{ .page.RelPermalink }}" aria-label="{{ .kind | title }}, {{ .when }}: {{ .page.Title }}, {{ $where }}"><i class="rt-mark rt-{{ .kind }}"></i><span class="rt-tip" aria-hidden="true"><b>{{ .page.Title }}</b>{{ $where }}<br>{{ .kind | title }} · {{ .when }}</span></a>
+          {{- end }}
+        </div>
+        <span class="rt-label">{{ $year }}</span>
+      </li>
+      {{- end }}
+    </ol>
+  </div>
+  <figcaption>
+    <span class="rt-keys">
+      {{- range slice "paper" "thesis" "talk" "poster" }}<span class="rt-key"><i class="rt-mark rt-{{ . }}"></i>{{ . | title }}</span>{{ end -}}
+    </span>
+    Research output per year, colored by type as in the list below. Select a block for details.
+  </figcaption>
+</figure>

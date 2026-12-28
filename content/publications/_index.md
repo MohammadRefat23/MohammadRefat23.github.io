@@ -12,6 +12,4 @@ cascade:
   share: false
 ---
 
-Peer-reviewed research and graduate thesis work applying computational methods to problems in astrophysics.
-
-{{< button text="View Full Profile on Google Scholar" url="https://scholar.google.com/citations?user=tXosG1EAAAAJ&hl=en" />}}
+Peer-reviewed research, graduate thesis work, talks and posters applying computational methods to problems in astrophysics. Profiles: [ORCID](https://orcid.org/0000-0003-3149-4501), [Google Scholar](https://scholar.google.com/citations?user=tXosG1EAAAAJ&hl=en).

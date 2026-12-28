@@ -219,6 +219,25 @@
 
     <span class="opacity-40">•</span>
 
+  {{ else if in (slice "events" "posters") $item.Section }}
+    {{/* Talks and posters: up to four authors in listed order, own name bold, then his role.
+         He presented every talk and poster on which he is first author. */}}
+    {{ $authors := $item.Params.authors }}
+    <div class="w-full text-sm leading-snug">
+      <p>
+        {{- range $i, $author := first 4 $authors -}}
+          {{- if $i }}, {{ end -}}
+          {{- if eq $author "admin" -}}
+            <strong class="text-zinc-700 dark:text-zinc-300">{{ with site.GetPage "/authors/admin" }}{{ .LinkTitle }}{{ else }}Mohammad Alvi Refat{{ end }}</strong>
+          {{- else -}}
+            {{ $author }}
+          {{- end -}}
+        {{- end -}}
+        {{- if gt (len $authors) 4 }}, et al.{{ end -}}
+      </p>
+      <p class="mt-1">My role: {{ if eq (index $authors 0) "admin" }}presenter{{ if gt (len $authors) 1 }} and first author{{ end }}{{ else }}co-author{{ end }}</p>
+    </div>
+
   {{ else }}
 
     {{/* All other cards: preserve original HugoBlox behavior */}}

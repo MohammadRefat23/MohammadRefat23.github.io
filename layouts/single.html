@@ -57,7 +57,7 @@
                    class="inline-block h-4 w-4 rounded-full border border-current" 
                    loading="lazy" />
             {{ end }}
-            <div {{if $author_page.Params.website}}class="group-hover:underline"{{end}}>{{ $author_page.Title }}</div>
+            <div {{if $author_page.Params.website}}class="group-hover:underline"{{end}}>{{ replace $author_page.Title "Et Al." "et al." }}</div>
           </div>
           {{ with $author_page.Params.website }}
           </a>

@@ -1,0 +1,40 @@
+{{- /* One entry: linked title, authors (initials, own name bold), type tag with venue and year, links.
+       Lists of more than eight authors are cut to the first six, his own name and the last. */ -}}
+{{- $page := .page -}}
+{{- $kind := .kind -}}
+{{- $venue := $page.Params.event | default $page.Params.publication -}}
+{{- $me := "admin" -}}
+{{- $all := $page.Params.authors | default slice -}}
+{{- $count := len $all -}}
+{{- $shown := slice -}}
+{{- $skipped := false -}}
+{{- range $i, $author := $all -}}
+  {{- if or (le $count 8) (lt $i 6) (eq $author $me) (eq $i (sub $count 1)) -}}
+    {{- if $skipped -}}{{- $shown = $shown | append "…" -}}{{- $skipped = false -}}{{- end -}}
+    {{- $name := $author -}}
+    {{- if eq $author $me -}}{{- with site.GetPage "/authors/admin" -}}{{- $name = .Title -}}{{- end -}}{{- end -}}
+    {{- $words := cond (eq $name "et al.") (slice $name) (split $name " ") -}}
+    {{- $short := "" -}}
+    {{- range $j, $word := $words -}}
+      {{- if eq $j (sub (len $words) 1) -}}{{- $short = printf "%s%s" $short $word -}}
+      {{- else -}}{{- $short = printf "%s%s. " $short (substr $word 0 1) -}}{{- end -}}
+    {{- end -}}
+    {{- $short = htmlEscape $short -}}
+    {{- if eq $author $me -}}{{- $short = printf "<strong>%s</strong>" $short -}}{{- end -}}
+    {{- $shown = $shown | append $short -}}
+  {{- else -}}
+    {{- $skipped = true -}}
+  {{- end -}}
+{{- end -}}
+<li class="output" data-kind="{{ $kind }}" data-order="{{ .order }}" data-search="{{ delimit $all " " }} {{ $page.Params.publication_short }} {{ $page.Params.card_label }}">
+  <p class="output-title"><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></p>
+  <p class="output-authors">{{ delimit $shown ", " | safeHTML }}</p>
+  <p class="output-venue"><span class="output-tag output-{{ $kind }}">{{ $kind | title }}</span> <em>{{ $venue }}</em> ({{ .year }})</p>
+  {{- with $page.Params.links }}
+  <p class="output-links">
+    {{- range . }}
+    <a href="{{ .url }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .label | default (.type | title) }}</a>
+    {{- end }}
+  </p>
+  {{- end }}
+</li>

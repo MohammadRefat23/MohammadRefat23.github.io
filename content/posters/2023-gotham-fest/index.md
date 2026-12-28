@@ -5,6 +5,7 @@ show_date_updated: false
 weight: 40
 authors:
   - admin
+  - "Johanna Vos"
 event: "Center for Computational Astrophysics Gotham Fest"
 location: "Simons Foundation, New York, NY, USA"
 summary: "Poster at the Center for Computational Astrophysics Gotham Fest (2023)."

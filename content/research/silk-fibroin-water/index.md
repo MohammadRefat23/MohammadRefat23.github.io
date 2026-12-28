@@ -32,8 +32,7 @@ With postdoctoral researcher W. MacSwain, I am setting up two kinds of simulatio
 ## My Role
 
 - Preparing the input structures, force-field parameters and job scripts.
-- Analyzing the simulation output.
-- Production runs are performed by collaborators.
+- Production runs will be performed by collaborators.
 
 ## Current Status
 

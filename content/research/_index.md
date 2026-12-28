@@ -1,6 +1,6 @@
 ---
 title: "Research"
-date: 2024-05-19
+date: 2026-12-28
 type: landing
 summary: "Selected computational physics research applying inverse methods, numerical modeling, statistical inference, spectroscopy, and spatial statistics."
 
