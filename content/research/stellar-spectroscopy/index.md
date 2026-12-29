@@ -1,7 +1,7 @@
 ---
 
 title: "Stellar Spectroscopy and Chemical Abundance Analysis"
-summary: "Validating a high-resolution spectroscopic workflow for measuring stellar parameters and chemical abundances in red giants."
+summary: "Developing and validating a spectroscopic analysis workflow for stellar parameter estimation and chemical-abundance measurements using high-resolution observations of red giants."
 date: 2018-08-01
 featured: true
 weight: 40
@@ -23,33 +23,51 @@ image:
 
 ## Overview
 
-The chemical composition and motion of a star provide clues to where it formed within the Milky Way.
+The chemical composition of a star preserves information about the environment in which it formed. Measuring these chemical signatures requires accurate estimates of stellar atmospheric parameters and elemental abundances.
 
-In this project, I developed and validated a high-resolution stellar-spectroscopy workflow for analyzing red giants near the interface between the Galactic disk and halo. The goal was to measure stellar atmospheric parameters and chemical abundances accurately enough to support later chemical-tagging analyses.
+In this project, I developed and validated a computational workflow for analyzing high-resolution spectra of red giants near the interface between the Galactic disk and halo. The objective was to establish a reliable procedure for subsequent chemical-tagging studies.
 
 ## My Contributions
 
-- Developed a spectroscopic analysis workflow using **Spectroscopy Made Harder (SMHr)**.
-- Normalized high-resolution echelle spectra and measured individual absorption-line strengths.
-- Iteratively inferred stellar atmospheric parameters by comparing observed spectra with stellar models.
-- Validated the workflow using the benchmark red giant **Arcturus**.
-- Compared derived stellar parameters with published literature values to assess the accuracy of the method.
+- Developed a spectroscopic analysis workflow using Spectroscopy Made Harder (SMHr).
+- Processed and normalized high-resolution echelle spectra.
+- Measured absorption-line equivalent widths to determine elemental abundances.
+- Iteratively estimated stellar atmospheric parameters using stellar-atmosphere models.
+- Evaluated the accuracy of the workflow against published measurements of the benchmark red giant Arcturus.
 
 ## Methods
 
-The workflow combined high-resolution spectroscopy, continuum normalization, equivalent-width measurements, stellar-atmosphere modeling, iterative parameter estimation, and comparison against literature benchmarks.
+### Spectral Analysis
+
+I normalized observed spectra to establish a consistent continuum and measured the equivalent widths of individual absorption lines.
+
+These measurements provided the observational constraints needed to estimate elemental abundances and characterize the stellar atmosphere.
+
+### Iterative Parameter Estimation
+
+I iteratively adjusted stellar atmospheric parameters to obtain a consistent solution for effective temperature, surface gravity, and metallicity.
+
+The resulting parameters were compared against independently published measurements to evaluate the accuracy of the analysis procedure.
 
 ## Key Results
 
-- Derived an effective temperature of **4300 K** for Arcturus.
-- Measured a surface gravity of **log \(g = 1.6\)**.
-- Derived a metallicity of **[Fe/H] = −0.65**.
-- All three values agreed with published measurements within their reported uncertainties.
-- The validation established a proof of concept for applying the same workflow to a broader sample of red giants for chemical-tagging studies.
+The analysis of Arcturus produced the following atmospheric parameters:
+
+| Parameter | Derived Value |
+| :--- | ---: |
+| Effective temperature | 4300 K |
+| Surface gravity (log g) | 1.6 |
+| Metallicity ([Fe/H]) | −0.65 dex |
+
+All three parameters agreed with published measurements within their reported uncertainties.
+
+The recovered effective temperature and metallicity were within 50 K and 0.07 dex of the reference values, respectively.
+
+These results established a proof of concept for applying the workflow to a broader sample of red giants for chemical-tagging studies.
 
 ![Comparison between the stellar parameters derived for Arcturus and published literature values.](arcturus-results.png)
 
-*The parameters derived with SMHr were consistent with previous measurements, validating the analysis procedure before applying it to additional red giants.*
+*Comparison of the atmospheric parameters derived for Arcturus using SMHr with published reference measurements. Agreement within the reported uncertainties supports the accuracy of the spectroscopic analysis workflow.*
 
 ## Research Outputs
 

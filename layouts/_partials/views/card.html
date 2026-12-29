@@ -189,41 +189,47 @@
           {{ if $item.Params.authors }}
 
   {{ if eq $item.Section "publications" }}
-    {{/* Publications: show first 3 authors, including admin's real name */}}
-    <div class="flex items-center gap-2 min-w-0">
 
-      <div class="w-6 h-6 bg-primary-100 dark:bg-primary-900/50 rounded-full flex items-center justify-center flex-shrink-0">
-        {{ partial "functions/get_icon" (dict "name" "hero/user-group" "attributes" "class=\"w-4 h-4 text-primary-600 dark:text-primary-400\"") }}
+    {{/* Publications: authors and journal information */}}
+    {{ $authors := $item.Params.authors }}
+
+    <div class="w-full text-sm leading-snug">
+
+      <div class="flex items-center gap-2 min-w-0">
+
+        <div class="w-6 h-6 bg-primary-100 dark:bg-primary-900/50 rounded-full flex items-center justify-center flex-shrink-0">
+          {{ partial "functions/get_icon" (dict "name" "hero/user-group" "attributes" "class=\"w-4 h-4 text-primary-600 dark:text-primary-400\"") }}
+        </div>
+
+        <span>
+          {{- range $i, $author := first 3 $authors -}}
+            {{- if $i }}, {{ end -}}
+            {{- if eq $author "admin" -}}
+              <strong class="text-zinc-700 dark:text-zinc-300">{{ with site.GetPage "/authors/admin" }}{{ .LinkTitle }}{{ else }}Mohammad Alvi Refat{{ end }}</strong>
+            {{- else -}}
+              {{ $author }}
+            {{- end -}}
+          {{- end -}}
+          {{- if gt (len $authors) 3 }}, et al.{{ end -}}
+        </span>
+
       </div>
 
-      {{ $authors := $item.Params.authors }}
+      {{ with $item.Params.publication }}
+        <p class="mt-2 italic text-zinc-600 dark:text-zinc-400">
+          {{ . | markdownify }}
+        </p>
+      {{ end }}
 
-      <span class="text-sm leading-snug">
-        {{ range $i, $author := first 3 $authors }}
-          {{ if gt $i 0 }}, {{ end }}
-
-          {{ if eq $author "admin" }}
-            {{ with site.GetPage "/authors/admin" }}
-              {{ .LinkTitle }}
-            {{ else }}
-              Mohammad Alvi Refat
-            {{ end }}
-          {{ else }}
-            {{ $author }}
-          {{ end }}
-        {{ end }}
-
-        {{ if gt (len $authors) 3 }}, et al.{{ end }}
-      </span>
     </div>
 
-    <span class="opacity-40">•</span>
-
   {{ else if in (slice "events" "posters") $item.Section }}
-    {{/* Talks and posters: up to four authors in listed order, own name bold, then his role.
-         He presented every talk and poster on which he is first author. */}}
+
+    {{/* Presentations and posters */}}
     {{ $authors := $item.Params.authors }}
+
     <div class="w-full text-sm leading-snug">
+
       <p>
         {{- range $i, $author := first 4 $authors -}}
           {{- if $i }}, {{ end -}}
@@ -235,7 +241,18 @@
         {{- end -}}
         {{- if gt (len $authors) 4 }}, et al.{{ end -}}
       </p>
-      <p class="mt-1">My role: {{ if eq (index $authors 0) "admin" }}presenter{{ if gt (len $authors) 1 }} and first author{{ end }}{{ else }}co-author{{ end }}</p>
+
+      {{ if gt (len $authors) 1 }}
+        <p class="mt-1 text-zinc-500 dark:text-zinc-400">
+          My role:
+          {{ if eq (index $authors 0) "admin" }}
+            Presenter and first author
+          {{ else }}
+            Co-author
+          {{ end }}
+        </p>
+      {{ end }}
+
     </div>
 
   {{ else }}

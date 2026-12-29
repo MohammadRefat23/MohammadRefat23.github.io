@@ -1,7 +1,7 @@
 ---
 
 title: "Starspot Inference Using Light Curve Inversion Techniques"
-summary: "Testing what stellar rotation, activity, and surface structure can be recovered from photometric light-curve inversion."
+summary: "Investigating the limits of light-curve inversion using 1,000 synthetic stellar light curves to determine which physical properties can be reliably recovered from photometric observations."
 date: 2023-08-01
 featured: true
 weight: 10
@@ -23,29 +23,51 @@ image:
 
 ## Overview
 
-Most stars cannot be spatially resolved, so their surface features must be inferred indirectly from changes in brightness as the star rotates. This thesis investigated which physical properties can be recovered reliably from that one-dimensional signal.
+Can the surface of a star be reconstructed uniquely from its observed brightness over time?
 
-I analyzed synthetic, evolving starspot light curves generated with **butterpy** using two contrasting approaches: **starry**, which represents surface brightness with spherical harmonics, and **fleck**, which models discrete circular spots.
+Most stars cannot be spatially resolved, requiring astronomers to infer their surface properties indirectly from photometric observations. As a star rotates, surface features such as starspots produce variations in its observed brightness.
+
+Reconstructing a two-dimensional surface from a one-dimensional light curve is an ill-posed inverse problem. Different surface configurations can produce nearly identical observations, making it difficult to determine which inferred properties are physically meaningful.
+
+My M.S. thesis investigated the limits of this reconstruction and identified which stellar properties could be recovered reliably despite these degeneracies.
 
 ## My Contributions
 
-- Analyzed 1,000 synthetic evolving starspot light curves using **butterpy**.
-- Implemented and compared light-curve inversion workflows using **starry** and **fleck**.
-- Evaluated which rotational, activity, and surface properties could be recovered reliably from photometric observations.
-- Quantified relationships between stellar activity, photometric variability, and spherical-harmonic power.
-- Investigated degeneracies in stellar surface reconstruction by comparing different maps that produced similar light-curve fits.
+- Developed Python workflows to analyze 1,000 synthetic light curves of stars with evolving starspot distributions.
+- Implemented and compared two approaches to light-curve inversion using `starry` and `fleck`.
+- Evaluated parameter recovery across variations in photometric noise, stellar inclination, and starspot configuration.
+- Investigated degeneracies by comparing reconstructed surface maps that produced similar light-curve fits.
+- Quantified relationships between simulated stellar activity, photometric variability, and spherical-harmonic power.
 
 ## Methods
 
-The analysis combined forward modeling, time-series analysis, spherical-harmonic surface representations, discrete starspot models, numerical optimization, and statistical comparisons across simulated stellar populations.
+### Forward Modeling
+
+Synthetic light curves generated with `butterpy` provided a controlled dataset with known underlying stellar properties and evolving starspot distributions. This allowed the inferred properties to be compared directly against the simulation inputs.
+
+### Inverse Modeling
+
+I compared two representations of stellar surface structure:
+
+- **Spherical-harmonic modeling (`starry`):** Represents the stellar surface brightness distribution as a weighted combination of spherical harmonics.
+- **Discrete spot modeling (`fleck`):** Represents individual starspots as circular features with specified physical and geometric parameters.
+
+Comparing these approaches allowed me to investigate how the choice of surface representation affects the interpretation of an inferred solution.
+
+### Model Validation
+
+I evaluated the recovery of stellar rotation, magnetic activity indicators, and surface structure across the simulated population.
+
+The analysis examined both the agreement between modeled and simulated light curves and the extent to which reconstructed surface properties corresponded to the underlying physical configurations.
 
 ## Key Results
 
-- Both inversion methods reliably recovered stellar rotation.
-- Neither method consistently reproduced changes in light-curve amplitude as starspots evolved.
-- Similar light-curve fits could correspond to substantially different surface maps, demonstrating that individual spot locations, sizes, and shapes are not uniquely constrained by photometry alone.
-- Greater stellar activity was associated with stronger photometric variability and increased power in higher-order spherical harmonics.
-- Light-curve inversion was therefore more reliable for recovering statistical indicators of rotation and activity than for producing unique maps of individual starspots.
+- **Stellar rotation:** Both inversion methods reliably recovered stellar rotation in the tested cases.
+- **Surface reconstruction:** Substantially different surface maps could reproduce similar light curves, demonstrating that individual spot locations, sizes, and shapes were not uniquely constrained.
+- **Starspot evolution:** Neither method consistently reproduced changes in light-curve amplitude associated with evolving starspots.
+- **Stellar activity:** Greater simulated activity was associated with stronger photometric variability and increased power in higher-order spherical harmonics.
+
+These results demonstrate that useful physical information can be recovered from an underdetermined inverse problem even when the underlying spatial configuration cannot be uniquely reconstructed.
 
 ![Relationship between simulated stellar activity and spherical-harmonic power.](activity-harmonic-power.png)
 

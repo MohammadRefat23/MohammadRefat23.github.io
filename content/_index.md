@@ -9,14 +9,18 @@ design:
   spacing: '6rem'
 
 sections:
+  # Biography
   - block: resume-biography
     content:
-      # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
       text: |-
-        My research interests are in computational physics and numerical methods: molecular dynamics and Monte Carlo simulation, inverse problems, and Bayesian inference (MCMC) for fitting and testing physical models against data, such as force-field parameterization. Applications in biological and materials physics, including how water-responsive materials, such as silk fibroin and metal–peptide frameworks, take up and respond to water. In every project, I start by asking what a model can and cannot reliably recover from the data, and I test that before trusting a result. My research so far has been in astrophysics, where I used light-curve inversion, spectroscopy, and statistical modeling to recover stellar surfaces, brown-dwarf atmospheres, and the chemistry of a stellar stream.
+        I study how computational models can be used to understand physical systems and determine what can reliably be inferred from data. My research interests include molecular dynamics, Monte Carlo simulation, inverse problems, and Bayesian inference.
 
-        **Planning to apply to physics PhD programs in fall 2027, for Fall 2028 entry.**
+        My current research focuses on water-responsive materials, including regenerated silk fibroin and metal–peptide frameworks. I am particularly interested in connecting molecular-scale simulations with experimental measurements to understand how microscopic interactions give rise to macroscopic behavior.
+
+        My background is in computational astrophysics, where I investigated stellar surface reconstruction, atmospheric mapping, and the chemical properties of stellar populations.
+
+        **I plan to apply to physics PhD programs in fall 2027 for fall 2028 entry.**
 
         {{< button text="View Research" url="/research/" />}}
         {{< button text="View Projects" url="/projects/" />}}
@@ -28,18 +32,18 @@ sections:
         education: ''
         interests: ''
     design:
-      # Apply a gradient background
       css_class: hbx-bg-gradient
-      # Avatar customization
       avatar:
-        size: large # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
-        shape: circle # Options: circle (default), square, rounded
+        size: large
+        shape: circle
+
+  # Featured Research
   - block: collection
     id: research
     content:
       title: '<h2>Featured Research</h2>'
       text: 'Computational and statistical methods for studying physical systems.'
-      count: 0 # 0 = show every featured project (the default cap is 5)
+      count: 4
       filters:
         folders:
           - research
@@ -49,10 +53,25 @@ sections:
     design:
       view: article-grid
       fill_image: false
-      columns: 3
+      columns: 2
       show_date: false
       show_read_time: false
       show_read_more: false
+      spacing:
+        padding: ['4rem', '0', '1rem', '0']
+
+  # View All Research
+  - block: markdown
+    id: all-research
+    content:
+      text: |-
+        {{< button text="View All Research" url="/research/" />}}
+    design:
+      columns: '1'
+      spacing:
+        padding: ['1rem', '0', '3rem', '0']
+
+  # Recorded Talks
   - block: collection
     id: talks
     content:
@@ -64,13 +83,14 @@ sections:
     design:
       view: card
       show_read_time: false
+
+  # Publications
   - block: collection
     id: papers
     content:
       title: '<h2>Publications</h2>'
-      text:  |-
-        {{< button text="Full publication profile on Google Scholar" url="https://scholar.google.com/citations?user=tXosG1EAAAAJ&hl=en" />}}  
-        Below I highlight my thesis and peer-reviewed work. 
+      text: |-
+        {{< button text="View Google Scholar Profile" url="https://scholar.google.com/citations?user=tXosG1EAAAAJ&hl=en" />}}
       filters:
         folders:
           - publications

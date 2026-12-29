@@ -1,6 +1,6 @@
 ---
 title: "Resolved Stellar Clusters: Probabilistic Membership Inference"
-summary: "Auditing and correcting the statistics of an error-aware mixture model that assigns stellar-cluster membership from Gaia astrometry."
+summary: "Developing and validating probabilistic methods for stellar-cluster membership inference using Gaussian mixture models and Gaia measurement uncertainties."
 date: 2026-09-01
 hide_date: true
 featured: true
@@ -19,19 +19,28 @@ tags:
 
 ## Overview
 
-This ongoing project at the American Museum of Natural History estimates which stars belong to resolved stellar clusters using **Gaia** astrometry. The Python code fits an **expectation–maximization (EM) mixture model** that separates cluster members from field stars, using each star's reported measurement errors, and assigns every star a membership probability.
+How reliably can individual stars be assigned to a stellar cluster when their measured motions are uncertain and overlap with those of unrelated field stars?
+
+This project uses Gaia astrometry to estimate stellar-cluster membership probabilities through statistical mixture modeling. A central challenge is distinguishing genuine cluster structure from background contamination while accounting for differences in measurement precision between individual stars.
 
 ## My Contributions
 
-- Audited the statistical calculations in the membership code and corrected errors in them.
-- Incorporated per-star proper-motion measurement uncertainties into the mixture-model likelihood.
-- Evaluated how the field-star model interacts with one or more candidate cluster components.
-- Checked model assumptions and probability outputs with diagnostic calculations and visualizations.
+- Audited and corrected statistical calculations in an existing Python implementation of probabilistic stellar-cluster membership inference.
+- Incorporated individual proper-motion measurement uncertainties into the mixture-model likelihood.
+- Investigated how constraints on the background covariance matrix affect the separation of cluster and field-star populations.
+- Evaluated the behavior of the model when fitting multiple candidate cluster components.
+- Developed diagnostic calculations and visualizations to examine membership probabilities, model assumptions, and the influence of measurement uncertainties.
 
 ## Methods
 
-The workflow uses Python for data handling and numerical analysis. An expectation–maximization algorithm fits a mixture of cluster and field-star components to Gaia proper motions, with each star's measurement errors included in its likelihood, and returns per-star membership probabilities.
+The model represents the observed proper-motion distribution as a mixture of Gaussian components corresponding to candidate stellar clusters and the surrounding field population.
+
+An expectation–maximization (EM) algorithm estimates the parameters of each component. Individual measurement uncertainties are incorporated into the likelihood so that membership inference accounts for the precision of each observation.
+
+My work focuses on the statistical implementation of this model, including covariance constraints, uncertainty propagation, and the interpretation of the resulting membership probabilities.
 
 ## Current Status
 
-The project is in progress. I am validating the corrected probability calculations; final model validation and scientific conclusions are not yet reported here.
+I am validating the corrected statistical implementation and investigating how measurement uncertainties and background-model assumptions affect membership estimates.
+
+Quantitative validation results and scientific conclusions will be added as the project progresses.
