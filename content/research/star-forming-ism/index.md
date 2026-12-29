@@ -1,7 +1,7 @@
 ---
 
 title: "Two-Point Statistics in the Star-Forming Interstellar Medium"
-summary: summary: "Computing two-point spatial correlation functions from magnetohydrodynamic simulations to characterize chemical inhomogeneity, turbulent mixing, and the evolution of characteristic length scales."
+summary: "Computing two-point spatial correlation functions from magnetohydrodynamic simulations to characterize chemical inhomogeneity, turbulent mixing, and the evolution of characteristic length scales."
 featured: true
 weight: 50
 authors:

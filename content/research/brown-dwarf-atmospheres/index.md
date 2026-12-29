@@ -1,7 +1,7 @@
 ---
 
 title: "Mapping Brown Dwarf and Giant Exoplanet Atmospheres"
-summary: "Investigating the origin of the Jhelum stellar stream through chemical-abundance analysis of APOGEE-2 spectra, with a subsequent reconstruction of the analysis using public astronomical catalogs."
+summary: "Testing spherical-harmonic atmospheric mapping against three-dimensional simulations and Spitzer observations to investigate the effects of model complexity and evolving cloud structures."
 date: 2021-05-01
 featured: true
 weight: 20
@@ -23,44 +23,51 @@ image:
 
 ## Overview
 
-Can the chemical composition and orbital properties of stars reveal the origin of a disrupted stellar system?
+How accurately can atmospheric structure be reconstructed from the changing brightness of a rotating astronomical object?
 
-Stellar streams form when gravitational interactions disrupt globular clusters or dwarf galaxies, distributing their stars along extended orbital structures. These stars retain chemical signatures of their original environments, providing information about the assembly history of the Milky Way.
+Brown dwarfs and giant exoplanets exhibit photometric variability driven by heterogeneous atmospheric features, including evolving cloud structures. As these objects rotate, different regions of their atmospheres become visible, producing measurable variations in brightness.
 
-As part of the Sloan Digital Sky Survey Faculty and Student Team (SDSS FAST) program, I contributed to a collaborative investigation of the Jhelum stellar stream using high-resolution infrared spectroscopy from APOGEE-2 and astrometry from Gaia DR2.
-
-The project resulted in a peer-reviewed publication in *The Astrophysical Journal* (2021), on which I am the third author.
+This project investigated whether spherical-harmonic models could reconstruct large-scale atmospheric structure from time-series photometry and how the accuracy of these reconstructions depends on model complexity and atmospheric evolution.
 
 ## My Contributions
 
-- Performed chemical-abundance analysis of APOGEE-2 observations across six fields targeting the Jhelum stellar stream.
-- Compared elemental abundance ratios, including [Ca/Fe], [C/Fe], [Na/Fe], [Mg/Fe], and [Ni/Fe], as functions of stellar metallicity.
-- Compared candidate stars with previously published high-resolution spectroscopic measurements of Jhelum members.
-- Investigated chemical signatures associated with accreted stellar populations.
-- Contributed to the interpretation of the chemical properties of a newly identified metal-poor Jhelum member.
+- Implemented Python-based atmospheric mapping workflows using `starry`.
+- Tested light-curve inversion against synthetic observations generated from three-dimensional atmospheric circulation simulations.
+- Compared reconstructions across different spherical-harmonic degrees to evaluate the relationship between model complexity and reconstruction quality.
+- Applied the inversion framework to published Spitzer observations of two brown dwarfs.
+- Investigated the limitations of static atmospheric models when applied to evolving photometric variability.
 
 ## Methods
 
-### Chemical-Abundance Analysis
+### Spherical-Harmonic Modeling
 
-I investigated the relationships between elemental abundance ratios and metallicity to characterize the chemical properties of candidate stream members.
+I represented atmospheric brightness distributions using spherical harmonics, allowing spatial features of different characteristic scales to be modeled by varying the maximum harmonic degree.
 
-Comparing multiple elements provided constraints on the chemical evolution of the disrupted progenitor and its relationship to other stellar populations in the Galactic halo.
+Increasing the harmonic degree introduces additional spatial degrees of freedom. I compared models of varying complexity to determine how much spatial detail was necessary to reproduce the observed variability.
 
-### Collaborative Membership Analysis
+For an interactive introduction to this representation, see my [Spherical Harmonics Explorer](/projects/spherical-harmonics/).
 
-The broader collaboration combined spectroscopic measurements, Gaia astrometry, red-giant selection, and Galactic-orbit calculations to identify candidate members and investigate their dynamical and chemical properties.
+### Synthetic Data Validation
 
-The analysis also examined whether the Jhelum stellar stream shared a common origin with the Gaia–Enceladus–Sausage merger population.
+Synthetic light curves generated from three-dimensional atmospheric circulation simulations provided a controlled environment for evaluating the inversion framework.
+
+I compared reconstructed brightness distributions and modeled light curves across different harmonic degrees to assess which features could be recovered reliably.
+
+### Observational Application
+
+I applied the same framework to 20-hour Spitzer observations of two brown dwarfs:
+
+- 2MASS J0030300−145033 (2M0030)
+- 2MASS J06420559+4101599 (2M0642)
+
+These observations allowed me to evaluate how well a static brightness distribution could describe atmospheric variability over multiple rotations.
 
 ## Key Results
 
-The published collaboration reported the following findings:
-
-- **Candidate selection:** Seven stars from an initial sample of 289 APOGEE red giants exhibited astrometric properties consistent with the Jhelum stellar stream.
-- **Member identification:** One new member was identified near the tip of the red giant branch, with a metallicity of [Fe/H] = −2.2.
-- **Orbital properties:** The orbital properties of Jhelum stars were generally inconsistent with a shared origin with the selected Gaia–Enceladus–Sausage population.
-- **Progenitor classification:** The observed chemical-abundance patterns favored an accreted dwarf-galaxy origin, although a globular-cluster origin could not be excluded.
+- **Model complexity:** A maximum spherical-harmonic degree of \(l=5\) was sufficient to reproduce the principal features of the synthetic light curves.
+- **Atmospheric reconstruction:** The model reproduced the overall variability of 2M0030 and inferred a dominant bright atmospheric region.
+- **Temporal evolution:** The static model performed substantially worse for 2M0642, whose light curve evolved during the observation.
+- **Model limitations:** Increasing spatial complexity alone could not account for the effects of atmospheric evolution, motivating rotation-by-rotation analysis.
 
 ![Spitzer light curve, fitted model, and reconstructed atmospheric map for 2M0030.](2mass0030-inversion.png)
 
@@ -71,21 +78,6 @@ The published collaboration reported the following findings:
 This project highlighted the importance of distinguishing between insufficient model complexity and limitations in the underlying physical assumptions.
 
 A model with greater spatial resolution can represent more detailed atmospheric structure, but it cannot necessarily compensate for neglecting temporal evolution. This distinction informed my subsequent research into inverse problems and the reliability of physical parameter recovery.
-
-## Scientific Software and Reproducibility
-
-In 2026, I independently reconstructed the chemical-abundance component of this project as a documented and tested Python package using publicly available astronomical data.
-
-The reconstructed workflow uses:
-
-- **SDSS DR17:** Public APOGEE-2 spectroscopic measurements from the six Jhelum fields.
-- **VizieR:** Published chemical-abundance measurements of Jhelum members from Ji et al. (2020).
-
-The package implements data preparation, red-giant sample selection, chemical-abundance comparisons, and scientific visualization.
-
-The original collaboration used an internal APOGEE dataset processed with an earlier version of the spectroscopic analysis pipeline. Because DR17 introduced updated processing and abundance measurements, this reconstruction provides a public-data reanalysis of my contribution. Numerical differences from the original publication are expected.
-
-The source code, documentation, and tests are publicly available on GitHub.
 
 ## Research Outputs
 

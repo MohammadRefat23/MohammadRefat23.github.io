@@ -1,7 +1,7 @@
 ---
 
 title: "Chemodynamically Characterizing the Jhelum Stellar Stream"
-summary: "Combining APOGEE spectroscopy and Gaia astrometry to identify and chemically characterize the Jhelum stellar stream."
+summary: "Investigating the origin of the Jhelum stellar stream through chemical-abundance analysis of APOGEE-2 spectra, with a subsequent reconstruction of the analysis using public astronomical catalogs."
 date: 2020-05-01
 featured: true
 weight: 30
@@ -23,31 +23,63 @@ image:
 
 ## Overview
 
-Stellar streams are remnants of disrupted globular clusters or dwarf galaxies and preserve information about the Milky Way’s assembly history.
+Can the chemical composition and orbital properties of stars reveal the origin of a disrupted stellar system?
 
-In this collaboration project, the team combined high-resolution infrared spectroscopy from **APOGEE-2** with astrometry from **Gaia DR2** to identify candidate members of the Jhelum stellar stream and investigate the chemical and orbital properties of its disrupted progenitor. My part was the chemical-abundance analysis.
+Stellar streams form when gravitational interactions disrupt globular clusters or dwarf galaxies, distributing their stars along extended orbital structures. These stars retain chemical signatures of their original environments, providing information about the assembly history of the Milky Way.
+
+As part of the Sloan Digital Sky Survey Faculty and Student Team (SDSS FAST) program, I contributed to a collaborative investigation of the Jhelum stellar stream using high-resolution infrared spectroscopy from APOGEE-2 and astrometry from Gaia DR2.
+
+The project resulted in a peer-reviewed publication in *The Astrophysical Journal* (2021), on which I am the third author.
 
 ## My Contributions
 
-- Performed the chemical-abundance analysis for APOGEE-2 spectra of stars in six Jhelum fields, comparing [Ca/Fe], [C/Fe], [Na/Fe], [Mg/Fe], and [Ni/Fe] against [Fe/H] with published high-resolution Jhelum members to place the stream among accreted halo populations.
-- Contributed to the collaboration's identification of a new metal-poor red-giant member ([Fe/H] ≈ −2.2) whose abundances favored an accreted dwarf-galaxy origin, with a globular-cluster origin not excluded.
-- In 2026, rebuilt the workflow as a documented, tested Python package using public SDSS DR17 and VizieR data.
+- Performed chemical-abundance analysis of APOGEE-2 observations across six fields targeting the Jhelum stellar stream.
+- Compared elemental abundance ratios, including [Ca/Fe], [C/Fe], [Na/Fe], [Mg/Fe], and [Ni/Fe], as functions of stellar metallicity.
+- Compared candidate stars with previously published high-resolution spectroscopic measurements of Jhelum members.
+- Investigated chemical signatures associated with accreted stellar populations.
+- Contributed to the interpretation of the chemical properties of a newly identified metal-poor Jhelum member.
 
 ## Methods
 
-The collaboration's analysis combined high-resolution stellar spectroscopy, Gaia astrometry, chemical-abundance analysis, candidate selection, and Galactic-orbit comparisons to characterize the stream and constrain the nature of its progenitor.
+### Chemical-Abundance Analysis
 
-## Key Results (from the published paper)
+I investigated the relationships between elemental abundance ratios and metallicity to characterize the chemical properties of candidate stream members.
 
-- Seven stars from an initial sample of 289 APOGEE red giants had astrometric properties consistent with the Jhelum stellar stream.
-- One candidate was identified as a new Jhelum member near the tip of the red giant branch, with a metallicity of **[Fe/H] = −2.2**.
-- The candidate stars followed mutually consistent Galactic orbits.
-- Their orbital properties were generally inconsistent with a shared origin with the selected Gaia–Enceladus–Sausage population.
-- Their chemical-abundance patterns were consistent with an accreted dwarf-galaxy progenitor, although a globular-cluster origin could not be ruled out.
+Comparing multiple elements provided constraints on the chemical evolution of the disrupted progenitor and its relationship to other stellar populations in the Galactic halo.
+
+### Collaborative Membership Analysis
+
+The broader collaboration combined spectroscopic measurements, Gaia astrometry, red-giant selection, and Galactic-orbit calculations to identify candidate members and investigate their dynamical and chemical properties.
+
+The analysis also examined whether the Jhelum stellar stream shared a common origin with the Gaia–Enceladus–Sausage merger population.
+
+## Key Results
+
+The published collaboration reported the following findings:
+
+- **Candidate selection:** Seven stars from an initial sample of 289 APOGEE red giants exhibited astrometric properties consistent with the Jhelum stellar stream.
+- **Member identification:** One new member was identified near the tip of the red giant branch, with a metallicity of [Fe/H] = −2.2.
+- **Orbital properties:** The orbital properties of Jhelum stars were generally inconsistent with a shared origin with the selected Gaia–Enceladus–Sausage population.
+- **Progenitor classification:** The observed chemical-abundance patterns favored an accreted dwarf-galaxy origin, although a globular-cluster origin could not be excluded.
 
 ![Alpha-element abundances as a function of metallicity for the Jhelum candidates and comparison populations.](chemical-abundances.png)
 
 *The magnesium, calcium, oxygen, and silicon abundances provide chemical constraints on the nature of the stream’s disrupted progenitor.*
+
+## Scientific Software and Reproducibility
+
+In 2026, I independently reconstructed the chemical-abundance component of this project as a documented and tested Python package using publicly available astronomical data.
+
+The reconstructed workflow uses:
+
+- **SDSS DR17:** Public APOGEE-2 spectroscopic measurements from the six Jhelum fields.
+- **VizieR:** Published chemical-abundance measurements of Jhelum members from Ji et al. (2020).
+
+The package implements data preparation, red-giant sample selection, chemical-abundance comparisons, and scientific visualization.
+
+The original collaboration used an internal APOGEE dataset processed with an earlier version of the spectroscopic analysis pipeline. Because DR17 introduced updated processing and abundance measurements, this reconstruction provides a public-data reanalysis of my contribution. Numerical differences from the original publication are expected.
+
+The source code, documentation, and tests are publicly available on GitHub.
 
 ## Research Outputs
 
