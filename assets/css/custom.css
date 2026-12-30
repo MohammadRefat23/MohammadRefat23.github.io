@@ -488,3 +488,8 @@ p.powered-by:has([data-hbx="poweredby_brand"]) {
     padding-inline: 1rem;
   }
 }
+
+/* Hide duplicate See all button */
+section#research a[href="/research/"] {
+  display: none;
+}
