@@ -493,3 +493,15 @@ p.powered-by:has([data-hbx="poweredby_brand"]) {
 section#research a[href="/research/"] {
   display: none;
 }
+
+/* Hide reading times and their preceding separators */
+html:has(link[rel="canonical"]:is(
+  [href*="/research/"],
+  [href*="/publications/"]
+))
+.text-sm.flex.gap-y-2 > span.mx-1:is(
+  :has(+ span.mx-1:last-child),
+  span.mx-1 + span.mx-1:last-child
+) {
+  display: none;
+}
