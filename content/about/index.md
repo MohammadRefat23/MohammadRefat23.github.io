@@ -96,9 +96,9 @@ My teaching responsibilities included:
 
 | Course | Role |
 | :--- | :--- |
-| PHYS 2002 — Introductory Physics Lecture | Sole instructor |
-| PHYS 2003 — Introductory Physics Laboratory | Lead instructor |
-| PHYS 3001 — Physics II Laboratory | Lead instructor |
+| PHY 2002 — Introductory Physics Lecture | Sole instructor |
+| PHY 2003 — Introductory Physics Laboratory | Lead instructor |
+| PHY 3001 — Physics II Laboratory | Lead instructor |
 
 I taught both online and in-person lecture sections, developed lectures and assessments, and coordinated laboratory instruction with the corresponding lecture instructor.
 
