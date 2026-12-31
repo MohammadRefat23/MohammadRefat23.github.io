@@ -73,6 +73,10 @@ These results demonstrate that useful physical information can be recovered from
 
 *Higher activity levels generally require greater power in higher-order spherical harmonics, providing a statistical connection between the inversion output and stellar magnetic activity.*
 
+## Limitations
+
+In the synthetic tests, I could compare each reconstructed map with the known input surface. For an observed star, agreement with the light curve alone cannot establish that the inferred spots occupy the correct locations. I therefore interpret the harmonic power as a statistical indicator of activity in these simulations.
+
 ## Research Outputs
 
 {{< button text="Read Thesis" url="https://academicworks.cuny.edu/gc_etds/6480/" />}}

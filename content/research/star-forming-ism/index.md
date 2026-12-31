@@ -93,6 +93,10 @@ These findings motivated further investigation of the time-dependent relationshi
 
 *The characteristic scale at which the metallicity correlation falls to one-half fluctuates around approximately \(120 \pm 25\) pc.*
 
+## Limitations
+
+The half-correlation length describes the spatial pattern of metallicity over the simulated interval. The 10 Myr mixing time comes from dimensional analysis. Measuring how quickly an enrichment event disperses would require tracking its evolution directly.
+
 ## Computational Significance
 
 This project introduced me to the use of spatial statistics for extracting characteristic physical scales from numerical simulations.

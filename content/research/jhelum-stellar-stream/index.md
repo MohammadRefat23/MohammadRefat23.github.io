@@ -66,6 +66,10 @@ The published collaboration reported the following findings:
 
 *The magnesium, calcium, oxygen, and silicon abundances provide chemical constraints on the nature of the stream’s disrupted progenitor.*
 
+## Limitations
+
+The seven candidates passed an astrometric selection. Counting all seven as stream members would overstate the evidence. The collaboration identified one new member, and the available abundance measurements leave the progenitor classification open.
+
 ## Scientific Software and Reproducibility
 
 In 2026, I independently reconstructed the chemical-abundance component of this project as a documented and tested Python package using publicly available astronomical data.

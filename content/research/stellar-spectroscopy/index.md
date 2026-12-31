@@ -69,6 +69,10 @@ These results established a proof of concept for applying the workflow to a broa
 
 *Comparison of the atmospheric parameters derived for Arcturus using SMHr with published reference measurements. Agreement within the reported uncertainties supports the accuracy of the spectroscopic analysis workflow.*
 
+## Limitations
+
+The agreement with reference values for Arcturus tests the workflow at one point in stellar parameter space. It leaves open how accurately the same procedure recovers parameters for other red giants. That would require testing additional benchmark stars spanning a range of temperatures, surface gravities, and metallicities.
+
 ## Research Outputs
 
 {{< button text="Watch Research Talk" url="/events/2019-07-31-talk-2/" />}}

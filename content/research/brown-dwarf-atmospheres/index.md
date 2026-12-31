@@ -73,6 +73,10 @@ These observations allowed me to evaluate how well a static brightness distribut
 
 *The inversion reproduced the overall variability of 2M0030 and recovered a large bright region that dominated the observed modulation.*
 
+## Limitations
+
+The static map assumes that atmospheric features persist throughout the observation. At a given rotational phase, the model predicts the same brightness on every rotation. For 2M0642, a map fitted across the full observation can therefore obscure changes between rotations.
+
 ## Computational Significance
 
 This project highlighted the importance of distinguishing between insufficient model complexity and limitations in the underlying physical assumptions.
