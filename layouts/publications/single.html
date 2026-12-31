@@ -109,6 +109,9 @@
 
         <div class="mt-3">
           {{ partial "page_links_div.html" . }}
+          {{ with .Resources.GetMatch "*.bib" }}
+          <a class="site-button" href="{{ .RelPermalink }}" download>BibTeX</a>
+          {{ end }}
         </div>
       </div>
 

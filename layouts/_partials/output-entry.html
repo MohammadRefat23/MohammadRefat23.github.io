@@ -35,6 +35,9 @@
     {{- range . }}
     <a href="{{ .url }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .label | default (.type | title) }}</a>
     {{- end }}
+    {{- with $page.Resources.GetMatch "*.bib" }}
+    <a href="{{ .RelPermalink }}" download>BibTeX</a>
+    {{- end }}
   </p>
   {{- end }}
 </li>
