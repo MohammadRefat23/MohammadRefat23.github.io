@@ -30,6 +30,11 @@
   <p class="output-title"><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></p>
   <p class="output-authors">{{ delimit $shown ", " | safeHTML }}</p>
   <p class="output-venue"><span class="output-tag output-{{ $kind }}">{{ $kind | title }}</span> <em>{{ $venue }}</em> ({{ .year }})</p>
+  {{- if .show_summary }}
+    {{- with $page.Params.summary }}
+  <p class="output-summary">{{ . | markdownify }}</p>
+    {{- end }}
+  {{- end }}
   {{- with $page.Params.links }}
   <p class="output-links">
     {{- range . }}

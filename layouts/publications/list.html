@@ -21,7 +21,7 @@
     <h2 class="outputs-heading">Selected</h2>
     <ul class="outputs">
       {{ range $items }}
-        {{ if and .page.Params.featured (in (slice "paper" "thesis") .kind) }}{{ partial "output-entry.html" . }}{{ end }}
+        {{ if and .page.Params.featured (in (slice "paper" "thesis") .kind) }}{{ partial "output-entry.html" (merge . (dict "show_summary" true)) }}{{ end }}
       {{ end }}
     </ul>
   </section>
