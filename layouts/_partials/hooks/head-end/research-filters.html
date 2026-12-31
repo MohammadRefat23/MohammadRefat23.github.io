@@ -1,0 +1,72 @@
+{{/* Enhance only the research index. Keep the original Hugo cards and order. */}}
+<style>
+  .research-methods {margin:0 0 1.5rem; font-size:.95rem}
+  .research-methods div {display:flex;flex-wrap:wrap;gap:.5rem}
+  .research-methods button {border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;padding:.4rem .8rem;cursor:pointer;min-height:2.75rem}
+  .research-methods button[aria-pressed="true"] {background:#2563eb;border-color:#2563eb;color:white}
+  .research-methods button:focus-visible {outline:3px solid #6097fc;outline-offset:3px}
+  .research-methods p {margin:.65rem 0;font-size:.9rem}
+  .research-methods + .grid > [hidden] {display:none!important}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  if (location.pathname.replace(/\/$/, "") !== "/research") return;
+  const grid = document.querySelector('#section-collection .grid');
+  if (!grid || !grid.children.length) return;
+
+  // Keys are the final URL segments of the research pages.
+  const methods = {
+    'Molecular Simulation': ['silk-fibroin-water', 'metal-peptide-frameworks'],
+    'Inverse Problems': ['starspots', 'brown-dwarf-atmospheres'],
+    'Statistical Modeling': ['resolved-stellar-clusters'],
+    'Spectroscopy': ['jhelum-stellar-stream', 'stellar-spectroscopy'],
+    'Spatial Statistics': ['star-forming-ism']
+  };
+  const cards = Array.from(grid.children, card => ({
+    card, slug: card.querySelector('a[href]')?.pathname.split('/').filter(Boolean).pop()
+  }));
+  const names = Object.keys(methods).filter(name =>
+    cards.some(({slug}) => methods[name].includes(slug)));
+  if (!names.length) return;
+
+  const panel = document.createElement('div');
+  panel.className = 'research-methods';
+  const controls = document.createElement('div');
+  controls.setAttribute('role', 'group');
+  controls.setAttribute('aria-label', 'Filter research by method');
+  const status = document.createElement('p');
+  status.setAttribute('role', 'status');
+  const selected = new Set();
+  const buttons = new Map();
+
+  function render() {
+    let count = 0;
+    for (const {card, slug} of cards) {
+      card.hidden = selected.size > 0 &&
+        !Array.from(selected).some(name => methods[name].includes(slug));
+      if (!card.hidden) count++;
+    }
+    for (const [name, button] of buttons) {
+      button.setAttribute('aria-pressed', String(name ? selected.has(name) : !selected.size));
+    }
+    status.textContent = count + ' of ' + cards.length + ' projects shown. Select one or more methods to see projects matching any selection.';
+  }
+
+  for (const name of ['', ...names]) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = name || 'All projects';
+    button.addEventListener('click', () => {
+      if (!name) selected.clear();
+      else if (selected.has(name)) selected.delete(name);
+      else selected.add(name);
+      render();
+    });
+    buttons.set(name, button);
+    controls.append(button);
+  }
+  panel.append(controls, status);
+  grid.before(panel);
+  render();
+});
+</script>
